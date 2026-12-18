@@ -2,3 +2,4 @@ archive/*.zip
 decks/
 deck_figures/
 reference/
+*.pptx
