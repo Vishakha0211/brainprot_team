@@ -1,0 +1,198 @@
+[
+  {
+    "pdb_id": "1YCR",
+    "peptide_seq_expected": "ETFSDLWKLLPEN",
+    "peptide_seq_observed": "ETFSDLWKLLPEN",
+    "binder_name": "MDM2",
+    "peptide_chain": "B",
+    "binder_chain": "A",
+    "ptm_info": "None",
+    "peptide_center_of_mass": [
+      25.42080527280284,
+      -25.135265468496137,
+      -7.92108850458027
+    ],
+    "affinity": "600 nM",
+    "affinity_source": "Kussie et al., 1996",
+    "notes": "Chain B contains full peptide sequence",
+    "peptide_atoms": 113,
+    "binder_atoms": 705,
+    "sequence_discrepancy": {
+      "expected": "ETFSDLWKLLPEN",
+      "observed": "ETFSDLWKLLPEN",
+      "expected_length": 13,
+      "observed_length": 13,
+      "missing_positions": [],
+      "missing_count": 0,
+      "extra_residues": [],
+      "is_complete": true,
+      "discrepancy_note": "No discrepancy - observed matches expected sequence."
+    },
+    "uniprot_id": "Q00987",
+    "uniprot_info": {
+      "uniprot_id": "Q00987",
+      "protein_name": "E3 ubiquitin-protein ligase Mdm2",
+      "gene_name": "MDM2",
+      "organism": "Homo sapiens",
+      "sequence_length": 491,
+      "function": "E3 ubiquitin-protein ligase that mediates ubiquitination of p53/TP53, leading to its degradation by the proteasome (PubMed:29681526, PubMed:21317885). Inhibits p53/TP53- and p73/TP73-mediated cell cyc...",
+      "keywords": [
+        "3D-structure",
+        "Alternative splicing",
+        "Apoptosis",
+        "Cytoplasm",
+        "Host-virus interaction"
+      ]
+    }
+  },
+  {
+    "pdb_id": "1KL5",
+    "peptide_seq_expected": "WSHPQFEK",
+    "peptide_seq_observed": "SHPQF",
+    "binder_name": "Strep-Tactin",
+    "peptide_chain": "E",
+    "binder_chain": "A",
+    "ptm_info": "None",
+    "peptide_center_of_mass": [
+      12.762886372479526,
+      5.448159078305418,
+      29.478181795640424
+    ],
+    "affinity": "Not available",
+    "affinity_source": "Skerra et al.",
+    "notes": "PDB chains E-H have partial sequences; full sequence from PDB annotation",
+    "peptide_atoms": 44,
+    "binder_atoms": 948,
+    "sequence_discrepancy": {
+      "expected": "WSHPQFEK",
+      "observed": "SHPQF",
+      "expected_length": 8,
+      "observed_length": 5,
+      "missing_positions": [
+        [
+          1,
+          "W"
+        ],
+        [
+          2,
+          "S"
+        ],
+        [
+          3,
+          "H"
+        ],
+        [
+          4,
+          "P"
+        ],
+        [
+          5,
+          "Q"
+        ],
+        [
+          6,
+          "F"
+        ],
+        [
+          7,
+          "E"
+        ],
+        [
+          8,
+          "K"
+        ]
+      ],
+      "missing_count": 8,
+      "extra_residues": [],
+      "is_complete": false,
+      "discrepancy_note": "Missing 8 residues: pos 1 (W), pos 2 (S), pos 3 (H), pos 4 (P), pos 5 (Q)... and 3 more | Note: The PDB structure contains partial peptide sequence. | Full expected sequence: WSHPQFEK | Use expected sequence for downstream design, observed coordinates for structure."
+    },
+    "uniprot_id": "P22629",
+    "uniprot_info": {
+      "uniprot_id": "P22629",
+      "protein_name": "Streptavidin",
+      "gene_name": "",
+      "organism": "Streptomyces avidinii",
+      "sequence_length": 183,
+      "function": "The biological function of streptavidin is not known. Forms a strong non-covalent specific complex with biotin (one molecule of biotin per subunit of streptavidin)",
+      "keywords": [
+        "3D-structure",
+        "Biotin",
+        "Direct protein sequencing",
+        "Secreted",
+        "Signal"
+      ]
+    }
+  },
+  {
+    "pdb_id": "1YWT",
+    "peptide_seq_expected": "RLSYpSTP",
+    "peptide_seq_observed": "SHSYPA",
+    "binder_name": "14-3-3",
+    "peptide_chain": "C",
+    "binder_chain": "A",
+    "ptm_info": "Phosphorylated serine (SEP)",
+    "peptide_center_of_mass": [
+      26.2466801071167,
+      40.65920013427734,
+      63.178860092163085
+    ],
+    "affinity": "100 nM",
+    "affinity_source": "Yaffe et al., 1997",
+    "notes": "Chain C contains phosphorylated serine (SEP)",
+    "peptide_atoms": 50,
+    "binder_atoms": 1793,
+    "sequence_discrepancy": {
+      "expected": "RLSYpSTP",
+      "observed": "SHSYPA",
+      "expected_length": 8,
+      "observed_length": 6,
+      "missing_positions": [
+        [
+          1,
+          "R"
+        ],
+        [
+          2,
+          "L"
+        ],
+        [
+          5,
+          "p"
+        ],
+        [
+          6,
+          "S"
+        ],
+        [
+          7,
+          "T"
+        ],
+        [
+          8,
+          "P"
+        ]
+      ],
+      "missing_count": 6,
+      "extra_residues": [],
+      "is_complete": false,
+      "discrepancy_note": "Missing 6 residues: pos 1 (R), pos 2 (L), pos 5 (p), pos 6 (S), pos 7 (T)... and 1 more | Note: The PDB structure contains partial peptide sequence. | Full expected sequence: RLSYpSTP | Use expected sequence for downstream design, observed coordinates for structure."
+    },
+    "uniprot_id": "Q04917",
+    "uniprot_info": {
+      "uniprot_id": "Q04917",
+      "protein_name": "14-3-3 protein eta",
+      "gene_name": "YWHAH",
+      "organism": "Homo sapiens",
+      "sequence_length": 246,
+      "function": "Adapter protein implicated in the regulation of a large spectrum of both general and specialized signaling pathways. Binds to a large number of partners, usually by recognition of a phosphoserine or p...",
+      "keywords": [
+        "3D-structure",
+        "Acetylation",
+        "Direct protein sequencing",
+        "Phosphoprotein",
+        "Proteomics identification"
+      ]
+    }
+  }
+]

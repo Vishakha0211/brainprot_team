@@ -1,0 +1,37 @@
+======================================================================
+AIPDx STEP 1: COMPREHENSIVE SEQUENCE DISCREPANCY ANALYSIS
+======================================================================
+
+PURPOSE: Document what data says vs what PDB files actually contain
+
+======================================================================
+1. ROLE OF DATA SOURCES
+======================================================================
+
+PDB (Protein Data Bank):
+  - Provides: 3D atomic coordinates (x, y, z positions)
+  - Stores: Experimentally determined structures (X-ray, NMR, Cryo-EM)
+  - Limitation: May have missing residues, water molecules, missing atoms
+  - Example: 1KL5.pdb has chains E-H for peptide, but they're incomplete
+
+UniProt (Universal Protein Resource):
+  - Provides: Canonical protein sequences, annotations, metadata
+  - Stores: Reviewed, authoritative protein information
+  - Use: Cross-reference to verify expected sequences
+  - Example: P22629 (streptavidin) has full sequence information
+
+Literature (Reference):
+  - Provides: Experimental binding affinities, functional data
+  - Stores: Published research findings
+  - Use: Validation baseline for computational predictions
+  - Example: Kussie et al., 1996 (MDM2-p53 affinity)
+
+KEY INSIGHT:
+  PDB = WHERE atoms are (structure)
+  UniProt = WHAT the protein is (sequence/identity)
+  Literature = WHAT it does (function/affinity)
+  All three must be cross-referenced for validation
+
+======================================================================
+2. COMPLEX-BY-COMPLEX ANALYSIS
+======================================================================

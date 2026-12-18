@@ -1,0 +1,108 @@
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+Removing degenerated triangles
+Removing degenerated triangles
+Removing degenerated triangles
+1YCR_B_A
+Reading data from input ply surface files.
+Dijkstra took 0.61s
+Only MDS time: 44.72s
+Full loop time: 60.82s
+MDS took 60.82s
+Dijkstra took 2.40s
+Only MDS time: 10.59s
+Full loop time: 18.09s
+MDS took 18.09s
+Computing shape complementarity took 1.10
+1YCR_B_A
+Reading data from input ply surface files.
+Dijkstra took 0.34s
+Only MDS time: 1.13s
+Full loop time: 2.09s
+MDS took 2.09s
+Dijkstra took 1.31s
+Only MDS time: 4.07s
+Full loop time: 7.82s
+MDS took 7.82s
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 04:15:04.158682: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+1YCR_B_A
+Number of vertices: 539
+Data loading time: 0.16s
+Running time: 3.81s
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+sc_labels (2, 539, 10) iface sum 178.0 of 539
+MaSIF centre rule (argmax median sc): 39 median sc there 0.649

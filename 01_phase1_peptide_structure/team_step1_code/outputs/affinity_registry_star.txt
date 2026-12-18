@@ -1,0 +1,68 @@
+================================================================================
+AIPDx Step 1*: Benchmarking with HOH Filtering
+Option 1: Filter out water molecules from peptide chains
+================================================================================
+
+PDB ID: 1YCR
+  Peptide: ETFSDLWKLLPEN
+  Binder: MDM2
+  Peptide Chain: B
+  Binder Chain: A
+  PTM: None
+  Peptide Center of Mass: [25.42080527280284, -25.135265468496137, -7.92108850458027]
+  Experimental Affinity: 600 nM
+  Source: Kussie et al., 1996
+  Peptide Atoms (before filter): 113
+  Peptide Atoms (after filter): 113
+  Binder Atoms: 705
+  Peptide Complete: True
+  Observed Sequence: ETFSDLWKLLPEN
+  Missing Residues: 0
+  UniProt ID: Q00987
+  Protein Name: E3 ubiquitin-protein ligase Mdm2
+  Gene: MDM2
+  Organism: Homo sapiens
+  Sequence Length: 491 aa
+
+PDB ID: 1KL5
+  Peptide: WSHPQFEK
+  Binder: Strep-Tactin
+  Peptide Chain: H
+  Binder Chain: A
+  PTM: None
+  Peptide Center of Mass: [11.838272814317182, -18.051872738924892, 22.1441818930886]
+  Experimental Affinity: Not available
+  Source: Skerra et al.
+  Peptide Atoms (before filter): 57
+  Peptide Atoms (after filter): 55
+  Binder Atoms: 948
+  Peptide Complete: False
+  Observed Sequence: HPQFEK
+  Missing Residues: 2
+  UniProt ID: P22629
+  Protein Name: Streptavidin
+  Organism: Streptomyces avidinii
+  Sequence Length: 183 aa
+
+PDB ID: 1YWT
+  Peptide: RLSYpSTP
+  Binder: 14-3-3
+  Peptide Chain: C
+  Binder Chain: A
+  PTM: Phosphorylated serine (SEP)
+  Peptide Center of Mass: [26.2466801071167, 40.65920013427734, 63.178860092163085]
+  Experimental Affinity: 100 nM
+  Source: Yaffe et al., 1997
+  Peptide Atoms (before filter): 50
+  Peptide Atoms (after filter): 50
+  Binder Atoms: 1793
+  Peptide Complete: False
+  Observed Sequence: SHSYPA
+  Missing Residues: 2
+  UniProt ID: Q04917
+  Protein Name: 14-3-3 protein eta
+  Gene: YWHAH
+  Organism: Homo sapiens
+  Sequence Length: 246 aa
+
+================================================================================

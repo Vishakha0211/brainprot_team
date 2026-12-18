@@ -1,0 +1,74 @@
+reduce: version 3.23 05/21/2013, Copyright 1997-2013, J. Michael Word
+Processing file: "data_preparation/reduce_trimmed.pdb"
+Database of HETATM connections: "data_preparation/reduce_het_dict_SEP.txt"
+VDW dot density = 16/A^2
+Orientation penalty scale = 1 (100%)
+Eliminate contacts within 3 bonds.
+Ignore atoms with |occupancy| <= 0.01 during adjustments.
+Waters ignored if B-Factor >= 40 or |occupancy| < 0.66
+Aromatic rings in amino acids accept hydrogen bonds.
+Building His ring NH Hydrogens.
+Building or keeping OH & SH Hydrogens.
+Rotating NH3 Hydrogens.
+Processing Met methyls.
+ Singles(size 25): A  26 THR OG1 : A  31 LYS NZ  : A  36 LYS NZ  : A  39 LYS NZ  
+  : A  40 SER OG  : A  45 LYS NZ  : A  47 THR OG1 : A  48 TYR OH  : A  49 THR OG1 
+  : A  51 LYS NZ  : A  56 TYR OH  : A  62 MET CE  : A  63 THR OG1 : A  67 TYR OH  
+  : A  70 LYS NZ  : A  76 TYR OH  : A  77 CYS SG  : A  78 SER OG  : A  90 SER OG  
+  : A  92 SER OG  : A  94 LYS NZ  : A  98 LYS NZ  : A 100 TYR OH  : A 101 THR OG1 
+  : A 102 MET CE  
+ Set 1 (size 2): A 104 TYR OH  : A  50 MET CE  
+ Set 2 (size 2): A  60 TYR OH  : A  64 LYS NZ  
+ orientation 1: A  26 THR OG1 :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  31 LYS NZ  :NH3+    168: bump=0.000, HB=1.223, total=1.223
+ orientation 1: A  36 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 2: A  39 LYS NZ  :NH3+   -159: bump=-0.017, HB=1.399, total=1.381
+ orientation 4: A  40 SER OG  :   rot  -58: bump=-0.017, HB=1.377, total=1.360
+ orientation 2: A  45 LYS NZ  :NH3+   -136: bump=-0.344, HB=1.437, total=1.093
+ orientation 1: A  47 THR OG1 :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 6: A  48 TYR OH  :   rot  142: bump=-0.324, HB=1.121, total=0.798
+ orientation 2: A  49 THR OG1 :   rot  170: bump=0.000, HB=1.277, total=1.277
+ orientation 3: A  51 LYS NZ  :NH3+    141: bump=0.000, HB=0.500, total=0.500
+ orientation 1: A  56 TYR OH  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  62 MET CE  :methyl  180: bump=0.000, HB=0.000, total=0.000
+ orientation 3: A  63 THR OG1 :   rot   79: bump=0.000, HB=1.110, total=1.110
+ orientation 1: A  67 TYR OH  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  70 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  76 TYR OH  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 2: A  77 CYS SG  :   rot   61: bump=0.000, HB=0.148, total=0.148
+ orientation 1: A  78 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  90 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  92 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  94 LYS NZ  :NH3+    165: bump=0.000, HB=0.774, total=0.774
+ orientation 4: A  98 LYS NZ  :NH3+   -138: bump=-0.028, HB=1.351, total=1.324
+ orientation 1: A 100 TYR OH  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 3: A 101 THR OG1 :   rot   80: bump=0.000, HB=1.077, total=1.077
+ orientation 1: A 102 MET CE  :methyl -178: bump=-0.071, HB=0.000, total=-0.071
+
+ Processing set: A 104 TYR OH  [13]: A  50 MET CE  [4]
+ permutations: 52
+ Computing dot scores
+ Num optimizations problems to be solved for this clique: 1
+ Beginning Optimization
+ Dynamic programming succeeded to fully optimize hypergraph
+ Optimal score following low resolution optimization: -0.106
+> : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.106       > : -0.897       > : -0.807       > : -0.724       > : -0.621       > : -0.554       > : -0.464       > : -0.406       > : -0.354       > : -0.322       > : -0.276       > : -0.238       > : -0.203       > : -0.169       > : -0.141       > : -0.121       > : -0.107       > : -0.096       > : -0.091       > : -0.088       > : -0.088       > : -0.088       > : -0.088       > : -0.088       > : -0.088       > : -0.088       > : -0.088       > : -0.088       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       > : -0.084       
+ Optimal score following high resolution, local optimization: -0.084
+
+ Processing set: A  60 TYR OH  [13]: A  64 LYS NZ  [4]
+ permutations: 52
+ Computing dot scores
+ Num optimizations problems to be solved for this clique: 1
+ Beginning Optimization
+ Dynamic programming succeeded to fully optimize hypergraph
+ Optimal score following low resolution optimization: 1.376
+> : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : 1.376       > : -0.582       > : -0.494       > : -0.455       > : -0.397       > : -0.334       > : -0.256       > : -0.122       > : 0.030       > : 0.080       > : 0.105       > : 0.160       > : 0.226       > : 0.279       > : 0.314       > : 0.383       > : 0.493       > : 0.547       > : 0.625       > : 0.678       > : 0.730       > : 0.779       > : 0.827       > : 0.989       > : 1.035       > : 1.080       > : 1.084       > : 1.120       > : 1.156       > : 1.277       > : 1.309       > : 1.376       > : 1.407       > : 1.432       > : 1.459       > : 1.459       > : 1.459       > : 1.463       > : 1.483       > : 1.499       > : 1.532       > : 1.579       > : 1.585       > : 1.589       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       > : 1.591       
+ Optimal score following high resolution, local optimization: 1.591
+Found 0 hydrogens (0 hets)
+Standardized 0 hydrogens (0 hets)
+Added 742 hydrogens (0 hets)
+Removed 0 hydrogens (0 hets)
+Adjusted 26 group(s)
+If you publish work which uses reduce, please cite:
+Word, et. al. (1999) J. Mol. Biol. 285, 1735-1747.
+For more information see http://kinemage.biochem.duke.edu

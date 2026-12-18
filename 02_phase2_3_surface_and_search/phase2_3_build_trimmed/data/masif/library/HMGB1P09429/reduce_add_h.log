@@ -1,0 +1,64 @@
+reduce: version 3.23 05/21/2013, Copyright 1997-2013, J. Michael Word
+Processing file: "data_preparation/reduce_trimmed.pdb"
+Database of HETATM connections: "data_preparation/reduce_het_dict_SEP.txt"
+VDW dot density = 16/A^2
+Orientation penalty scale = 1 (100%)
+Eliminate contacts within 3 bonds.
+Ignore atoms with |occupancy| <= 0.01 during adjustments.
+Waters ignored if B-Factor >= 40 or |occupancy| < 0.66
+Aromatic rings in amino acids accept hydrogen bonds.
+Building His ring NH Hydrogens.
+Building or keeping OH & SH Hydrogens.
+Rotating NH3 Hydrogens.
+Processing Met methyls.
+ Singles(size 35): A   7 LYS NZ  : A   8 LYS NZ  : A  12 LYS NZ  : A  13 MET CE  
+  : A  14 SER OG  : A  15 SER OG  : A  16 TYR OH  : A  22 THR OG1 : A  23 CYS SG  
+  : A  28 LYS NZ  : A  29 LYS NZ  : A  30 LYS NZ  : A  35 SER OG  : A  39 SER OG  
+  : A  42 SER OG  : A  43 LYS NZ  : A  44 LYS NZ  : A  45 CYS SG  : A  46 SER OG  
+  : A  50 LYS NZ  : A  51 THR OG1 : A  52 MET CE  : A  53 SER OG  : A  55 LYS NZ  
+  : A  57 LYS NZ  : A  59 LYS NZ  : A  63 MET CE  : A  65 LYS NZ  : A  68 LYS NZ  
+  : A  71 TYR OH  : A  75 MET CE  : A  76 LYS NZ  : A  77 THR OG1 : A  78 TYR OH  
+  : A  82 LYS NZ  
+ orientation 1: A   7 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A   8 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  12 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 3: A  13 MET CE  :methyl  166: bump=-0.051, HB=0.000, total=-0.051
+ orientation 1: A  14 SER OG  :   rot  180: bump=-0.034, HB=0.000, total=-0.034
+ orientation 2: A  15 SER OG  :   rot  100: bump=0.000, HB=0.002, total=0.002
+ orientation 1: A  16 TYR OH  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 3: A  22 THR OG1 :   rot  -13: bump=-0.001, HB=0.965, total=0.964
+ orientation 2: A  23 CYS SG  :   rot  149: bump=-0.337, HB=0.627, total=0.290
+ orientation 1: A  28 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  29 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  30 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  35 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  39 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  42 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  43 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  44 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 2: A  45 CYS SG  :   rot  146: bump=-0.944, HB=0.719, total=-0.225
+ orientation 1: A  46 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  50 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 2: A  51 THR OG1 :   rot   -3: bump=-0.009, HB=0.109, total=0.100
+ orientation 3: A  52 MET CE  :methyl  156: bump=-1.012, HB=0.000, total=-1.012
+ orientation 3: A  53 SER OG  :   rot  -69: bump=0.000, HB=0.672, total=0.672
+ orientation 1: A  55 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  57 LYS NZ  :NH3+    168: bump=-0.028, HB=0.308, total=0.280
+ orientation 1: A  59 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  63 MET CE  :methyl  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  65 LYS NZ  :NH3+   -167: bump=0.000, HB=0.784, total=0.784
+ orientation 1: A  68 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 4: A  71 TYR OH  :   rot  107: bump=0.000, HB=0.000, total=0.000
+ orientation 2: A  75 MET CE  :methyl -169: bump=-0.052, HB=0.000, total=-0.052
+ orientation 1: A  76 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 2: A  77 THR OG1 :   rot    6: bump=-0.038, HB=0.133, total=0.095
+ orientation 1: A  78 TYR OH  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  82 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+Found 0 hydrogens (0 hets)
+Standardized 0 hydrogens (0 hets)
+Added 650 hydrogens (0 hets)
+Removed 0 hydrogens (0 hets)
+Adjusted 20 group(s)
+If you publish work which uses reduce, please cite:
+Word, et. al. (1999) J. Mol. Biol. 285, 1735-1747.
+For more information see http://kinemage.biochem.duke.edu

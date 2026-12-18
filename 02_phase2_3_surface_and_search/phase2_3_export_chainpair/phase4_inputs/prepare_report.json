@@ -1,0 +1,54 @@
+{
+ "target": {
+  "structure_id": "1YCR_B",
+  "n_vertices": 539,
+  "ply": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_chainpair\\data_preparation\\01-benchmark_surfaces\\1YCR_B.ply",
+  "pdb": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_chainpair\\data_preparation\\01-benchmark_pdbs\\1YCR_B.pdb",
+  "desc_flipped": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_chainpair\\data_preparation\\descriptors\\1YCR_B\\p1_desc_flipped.npy",
+  "indices": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_chainpair\\phase4_inputs\\patch_indices\\1YCR_B_list_indices.npy"
+ },
+ "binders": [
+  {
+   "binder_id": "HMGB1P09429_A"
+  },
+  {
+   "binder_id": "MDM2Q00987_A"
+  },
+  {
+   "binder_id": "MDM4O15151_A"
+  },
+  {
+   "binder_id": "MUL1Q969V5_A"
+  },
+  {
+   "binder_id": "RPA70P27694_A"
+  },
+  {
+   "binder_id": "S100A4P26447_A"
+  },
+  {
+   "binder_id": "S100BP04271_A"
+  },
+  {
+   "binder_id": "TAF9Q16594_A"
+  },
+  {
+   "binder_id": "TFB1P32776_A"
+  }
+ ],
+ "alignment_patches": {
+  "radius": 9.0,
+  "max_vertices": 100,
+  "source": "MaSIF's own p1_list_indices.npy (04a-precomputation_9A)"
+ },
+ "centers": {
+  "mode": "masif-sc-labels",
+  "vertices": [
+   39
+  ],
+  "how": "MaSIF's own rule: argmax of the median shape-complementarity label of the chain pair"
+ },
+ "iface_note": null,
+ "manifest": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_chainpair\\phase4_inputs\\binders.csv",
+ "centers_file": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_chainpair\\phase4_inputs\\target_centers.txt"
+}

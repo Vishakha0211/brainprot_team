@@ -1,0 +1,158 @@
+{
+ "binder": "MDM2Q00987_A",
+ "reference": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export\\reference\\1YCR_real.pdb",
+ "peptide_rmsd": 2.6730422880399747,
+ "model_vs_crystal_rmsd": 0.49071219847971714,
+ "T_true": [
+  [
+   -0.995092580061895,
+   0.055054389986741725,
+   0.08221782804811113,
+   -3.163709645673584
+  ],
+  [
+   0.08434850282775465,
+   0.9063823747278622,
+   0.41395207555150426,
+   4.767216454907397
+  ],
+  [
+   -0.05173091122798005,
+   0.4188555895841309,
+   -0.9065781311600527,
+   -17.710697385967038
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "n_target_interface": 574,
+ "n_binder_interface": 860,
+ "best_true_desc_dist": 1.1017252206802368,
+ "desc_rank_in_considered_pool": 9,
+ "centers_in_true_interface": [
+  3,
+  48,
+  85,
+  122,
+  318,
+  347,
+  412,
+  475,
+  567,
+  583
+ ],
+ "probes": [
+  {
+   "target_vertex": 122,
+   "binder_vertex": 5769,
+   "desc_dist": 1.1017252206802368,
+   "score_true_placement": 0.00021150562527707866,
+   "score_after_fitting": 0.12551985121328993,
+   "icp_fitness": 0.59,
+   "rmsd_fit_vs_true": 33.783771413986585
+  },
+  {
+   "target_vertex": 91,
+   "binder_vertex": 7165,
+   "desc_dist": 1.1945964097976685,
+   "score_true_placement": 0.0009141839563295843,
+   "score_after_fitting": 5.006667645396748e-05,
+   "icp_fitness": 0.43,
+   "rmsd_fit_vs_true": 28.3599749708693
+  },
+  {
+   "target_vertex": 121,
+   "binder_vertex": 6461,
+   "desc_dist": 1.2117358446121216,
+   "score_true_placement": 0.0010656958823766387,
+   "score_after_fitting": 0.0023778874219910783,
+   "icp_fitness": 0.38,
+   "rmsd_fit_vs_true": 25.341938513905646
+  },
+  {
+   "target_vertex": 70,
+   "binder_vertex": 5769,
+   "desc_dist": 1.2280914783477783,
+   "score_true_placement": 0.00019935237508494417,
+   "score_after_fitting": 0.038197482038017504,
+   "icp_fitness": 0.52,
+   "rmsd_fit_vs_true": 32.31493815471473
+  },
+  {
+   "target_vertex": 164,
+   "binder_vertex": 9695,
+   "desc_dist": 1.2283921241760254,
+   "score_true_placement": 0.00011303497040026339,
+   "score_after_fitting": 2.654859821138872e-05,
+   "icp_fitness": 0.29,
+   "rmsd_fit_vs_true": 27.884877459143958
+  },
+  {
+   "target_vertex": 478,
+   "binder_vertex": 4206,
+   "desc_dist": 1.2397453784942627,
+   "score_true_placement": 0.00014235641107458564,
+   "score_after_fitting": 0.0064625172391354685,
+   "icp_fitness": 0.47,
+   "rmsd_fit_vs_true": 29.292761446183892
+  },
+  {
+   "target_vertex": 463,
+   "binder_vertex": 2571,
+   "desc_dist": 1.243277668952942,
+   "score_true_placement": 0.0007852235377134572,
+   "score_after_fitting": 0.004076810235054485,
+   "icp_fitness": 0.53,
+   "rmsd_fit_vs_true": 23.975657789694235
+  },
+  {
+   "target_vertex": 131,
+   "binder_vertex": 12325,
+   "desc_dist": 1.2599281072616577,
+   "score_true_placement": 0.0007634979452082906,
+   "score_after_fitting": 0.00512611026569893,
+   "icp_fitness": 0.56,
+   "rmsd_fit_vs_true": 21.453836085258224
+  },
+  {
+   "target_vertex": 139,
+   "binder_vertex": 16413,
+   "desc_dist": 1.263795256614685,
+   "score_true_placement": 0.0010094992459021275,
+   "score_after_fitting": 0.0024057898783283616,
+   "icp_fitness": 0.39,
+   "rmsd_fit_vs_true": 36.923253272913435
+  },
+  {
+   "target_vertex": 495,
+   "binder_vertex": 13597,
+   "desc_dist": 1.275281310081482,
+   "score_true_placement": 0.0006815495374580938,
+   "score_after_fitting": 0.00904036129982213,
+   "icp_fitness": 0.61,
+   "rmsd_fit_vs_true": 28.095732197375405
+  },
+  {
+   "target_vertex": 459,
+   "binder_vertex": 9695,
+   "desc_dist": 1.2905012369155884,
+   "score_true_placement": 0.0008791140746708532,
+   "score_after_fitting": 0.002104146827794147,
+   "icp_fitness": 0.46,
+   "rmsd_fit_vs_true": 15.34145449546721
+  },
+  {
+   "target_vertex": 262,
+   "binder_vertex": 5769,
+   "desc_dist": 1.2965518236160278,
+   "score_true_placement": 0.0002184129420900597,
+   "score_after_fitting": 0.2771999716022329,
+   "icp_fitness": 0.48,
+   "rmsd_fit_vs_true": 33.672954658717806
+  }
+ ]
+}

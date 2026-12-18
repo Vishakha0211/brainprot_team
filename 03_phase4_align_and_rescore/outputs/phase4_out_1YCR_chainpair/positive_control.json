@@ -1,0 +1,307 @@
+{
+ "binder": "MDM2Q00987_A",
+ "reference": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_chainpair\\reference\\1YCR_real.pdb",
+ "peptide_rmsd": 3.2888442715856814e-15,
+ "residues_matched": 85,
+ "n_interface_residues": 35,
+ "poses": [
+  {
+   "rank": 1,
+   "nn_score": 0.9983742131688249,
+   "binder_vertex": 1586,
+   "target_center": 39,
+   "rmsd_all_ca": 1.3832517021949753,
+   "rmsd_interface": 1.0347208322689418
+  },
+  {
+   "rank": 2,
+   "nn_score": 0.9982412706549608,
+   "binder_vertex": 0,
+   "target_center": 39,
+   "rmsd_all_ca": 1.3464663920090925,
+   "rmsd_interface": 0.9344073280809972
+  },
+  {
+   "rank": 3,
+   "nn_score": 0.9982096041201367,
+   "binder_vertex": 2037,
+   "target_center": 39,
+   "rmsd_all_ca": 1.357799051922734,
+   "rmsd_interface": 0.9253155899679805
+  },
+  {
+   "rank": 4,
+   "nn_score": 0.9981349134929088,
+   "binder_vertex": 2089,
+   "target_center": 39,
+   "rmsd_all_ca": 1.4020861194999397,
+   "rmsd_interface": 1.0117635932840232
+  },
+  {
+   "rank": 5,
+   "nn_score": 0.997733740216535,
+   "binder_vertex": 728,
+   "target_center": 39,
+   "rmsd_all_ca": 1.368916036548938,
+   "rmsd_interface": 1.0053144928491857
+  },
+  {
+   "rank": 6,
+   "nn_score": 0.9973643929886529,
+   "binder_vertex": 1397,
+   "target_center": 39,
+   "rmsd_all_ca": 1.8120383469950923,
+   "rmsd_interface": 1.387660555183437
+  },
+  {
+   "rank": 7,
+   "nn_score": 0.9967533618072428,
+   "binder_vertex": 1537,
+   "target_center": 39,
+   "rmsd_all_ca": 1.279802932421909,
+   "rmsd_interface": 0.9111014797004149
+  },
+  {
+   "rank": 8,
+   "nn_score": 0.9966192626820207,
+   "binder_vertex": 1530,
+   "target_center": 39,
+   "rmsd_all_ca": 1.8536029906557538,
+   "rmsd_interface": 1.4097516735179625
+  },
+  {
+   "rank": 9,
+   "nn_score": 0.995761194875566,
+   "binder_vertex": 1377,
+   "target_center": 39,
+   "rmsd_all_ca": 1.7707228335348137,
+   "rmsd_interface": 1.3802313769725052
+  },
+  {
+   "rank": 10,
+   "nn_score": 0.9953064773620705,
+   "binder_vertex": 761,
+   "target_center": 39,
+   "rmsd_all_ca": 1.3836332727162035,
+   "rmsd_interface": 0.971928318162551
+  },
+  {
+   "rank": 11,
+   "nn_score": 0.9952368194414235,
+   "binder_vertex": 1178,
+   "target_center": 39,
+   "rmsd_all_ca": 2.1360597500955425,
+   "rmsd_interface": 1.8087001580085291
+  },
+  {
+   "rank": 12,
+   "nn_score": 0.9941221004337475,
+   "binder_vertex": 482,
+   "target_center": 39,
+   "rmsd_all_ca": 1.8199663415180365,
+   "rmsd_interface": 1.4528718861118037
+  },
+  {
+   "rank": 13,
+   "nn_score": 0.9935789176344813,
+   "binder_vertex": 1603,
+   "target_center": 39,
+   "rmsd_all_ca": 1.5040105881464896,
+   "rmsd_interface": 0.9695377519813074
+  },
+  {
+   "rank": 14,
+   "nn_score": 0.992685869368576,
+   "binder_vertex": 1574,
+   "target_center": 39,
+   "rmsd_all_ca": 2.3668008789288786,
+   "rmsd_interface": 2.0179033790985863
+  },
+  {
+   "rank": 15,
+   "nn_score": 0.9921443750004805,
+   "binder_vertex": 203,
+   "target_center": 39,
+   "rmsd_all_ca": 2.2034681204651214,
+   "rmsd_interface": 1.8230699053892232
+  },
+  {
+   "rank": 16,
+   "nn_score": 0.9921170778593426,
+   "binder_vertex": 460,
+   "target_center": 39,
+   "rmsd_all_ca": 1.1700301413180043,
+   "rmsd_interface": 1.0404098379178688
+  },
+  {
+   "rank": 17,
+   "nn_score": 0.9908778896948683,
+   "binder_vertex": 1394,
+   "target_center": 39,
+   "rmsd_all_ca": 1.9994558168718688,
+   "rmsd_interface": 1.527394634020285
+  },
+  {
+   "rank": 18,
+   "nn_score": 0.9863920399860147,
+   "binder_vertex": 1692,
+   "target_center": 39,
+   "rmsd_all_ca": 3.1807520266794973,
+   "rmsd_interface": 2.4777473769912395
+  },
+  {
+   "rank": 19,
+   "nn_score": 0.9808347794477343,
+   "binder_vertex": 2124,
+   "target_center": 39,
+   "rmsd_all_ca": 3.6285534259304613,
+   "rmsd_interface": 2.814388346896947
+  },
+  {
+   "rank": 20,
+   "nn_score": 0.9808174277980894,
+   "binder_vertex": 1510,
+   "target_center": 39,
+   "rmsd_all_ca": 3.937371409196665,
+   "rmsd_interface": 3.1382198307200024
+  },
+  {
+   "rank": 21,
+   "nn_score": 0.9791234157876837,
+   "binder_vertex": 1529,
+   "target_center": 39,
+   "rmsd_all_ca": 1.5115335746268728,
+   "rmsd_interface": 1.0172073583600636
+  },
+  {
+   "rank": 22,
+   "nn_score": 0.9758562868989975,
+   "binder_vertex": 330,
+   "target_center": 39,
+   "rmsd_all_ca": 3.310640026426594,
+   "rmsd_interface": 2.9138820167439166
+  },
+  {
+   "rank": 23,
+   "nn_score": 0.9713451462876002,
+   "binder_vertex": 603,
+   "target_center": 39,
+   "rmsd_all_ca": 4.882249121175994,
+   "rmsd_interface": 3.7988836754697006
+  },
+  {
+   "rank": 24,
+   "nn_score": 0.9694342088954293,
+   "binder_vertex": 1035,
+   "target_center": 39,
+   "rmsd_all_ca": 3.5003571632113872,
+   "rmsd_interface": 2.7073877260613455
+  },
+  {
+   "rank": 25,
+   "nn_score": 0.9654951230731592,
+   "binder_vertex": 1754,
+   "target_center": 39,
+   "rmsd_all_ca": 21.42775676988158,
+   "rmsd_interface": 21.124658790222647
+  },
+  {
+   "rank": 26,
+   "nn_score": 0.9639777085766895,
+   "binder_vertex": 2182,
+   "target_center": 39,
+   "rmsd_all_ca": 21.389532941942484,
+   "rmsd_interface": 21.104867136977788
+  },
+  {
+   "rank": 27,
+   "nn_score": 0.9583289922748262,
+   "binder_vertex": 1506,
+   "target_center": 39,
+   "rmsd_all_ca": 21.42096505433858,
+   "rmsd_interface": 21.13118098991738
+  },
+  {
+   "rank": 28,
+   "nn_score": 0.9569895529625085,
+   "binder_vertex": 462,
+   "target_center": 39,
+   "rmsd_all_ca": 21.46818131860771,
+   "rmsd_interface": 21.09680978929313
+  },
+  {
+   "rank": 30,
+   "nn_score": 0.9477791761185527,
+   "binder_vertex": 1424,
+   "target_center": 39,
+   "rmsd_all_ca": 21.60776489402614,
+   "rmsd_interface": 21.22825218765067
+  },
+  {
+   "rank": 35,
+   "nn_score": 0.9135142029724188,
+   "binder_vertex": 506,
+   "target_center": 39,
+   "rmsd_all_ca": 21.454642486172464,
+   "rmsd_interface": 21.124783470733643
+  },
+  {
+   "rank": 39,
+   "nn_score": 0.7568095958587804,
+   "binder_vertex": 1188,
+   "target_center": 39,
+   "rmsd_all_ca": 21.77501418221135,
+   "rmsd_interface": 21.68868951952037
+  },
+  {
+   "rank": 40,
+   "nn_score": 0.7189104033337385,
+   "binder_vertex": 2035,
+   "target_center": 39,
+   "rmsd_all_ca": 21.837880838423505,
+   "rmsd_interface": 21.76355128694251
+  },
+  {
+   "rank": 41,
+   "nn_score": 0.6852912806430521,
+   "binder_vertex": 2127,
+   "target_center": 39,
+   "rmsd_all_ca": 7.8569245272069805,
+   "rmsd_interface": 6.155204305626489
+  },
+  {
+   "rank": 47,
+   "nn_score": 0.16142593599734206,
+   "binder_vertex": 2092,
+   "target_center": 39,
+   "rmsd_all_ca": 21.581814342329565,
+   "rmsd_interface": 22.048265716633427
+  },
+  {
+   "rank": 51,
+   "nn_score": 0.08279612221689955,
+   "binder_vertex": 2171,
+   "target_center": 39,
+   "rmsd_all_ca": 22.600372080766434,
+   "rmsd_interface": 22.455681857335602
+  }
+ ],
+ "best_by_rmsd": {
+  "rank": 7,
+  "nn_score": 0.9967533618072428,
+  "binder_vertex": 1537,
+  "target_center": 39,
+  "rmsd_all_ca": 1.279802932421909,
+  "rmsd_interface": 0.9111014797004149
+ },
+ "best_rank": {
+  "rank": 1,
+  "nn_score": 0.9983742131688249,
+  "binder_vertex": 1586,
+  "target_center": 39,
+  "rmsd_all_ca": 1.3832517021949753,
+  "rmsd_interface": 1.0347208322689418
+ },
+ "verdict": "the true binding mode IS among the Phase 4 poses (interface RMSD < 5 A, MaSIF's own threshold)",
+ "found": true
+}

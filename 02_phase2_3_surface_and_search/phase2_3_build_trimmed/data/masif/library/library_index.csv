@@ -1,0 +1,10 @@
+scaffold_id,structure_id,source_pdb,n_vertices
+HMGB1P09429,HMGB1P09429_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\HMGB1_P09429.pdb,2473
+MDM2Q00987,MDM2Q00987_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MDM2_Q00987.pdb,2192
+MDM4O15151,MDM4O15151_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MDM4_O15151.pdb,2084
+MUL1Q969V5,MUL1Q969V5_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MUL1_Q969V5.pdb,7396
+RPA70P27694,RPA70P27694_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\RPA70_P27694.pdb,4259
+S100A4P26447,S100A4P26447_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\S100A4_P26447.pdb,1430
+S100BP04271,S100BP04271_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\S100B_P04271.pdb,2296
+TAF9Q16594,TAF9Q16594_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\TAF9_Q16594.pdb,3320
+TFB1P32776,TFB1P32776_A,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\TFB1_P32776.pdb,2685

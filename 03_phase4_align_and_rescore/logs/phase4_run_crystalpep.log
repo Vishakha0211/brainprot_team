@@ -1,0 +1,35 @@
+target: 539 vertices, patches of 67-100 points
+binders: 9
+target centres: [233, 109, 410, 419, 368, 263, 225, 1, 37, 437]
+target PDB: 113 heavy atoms (contacts/clashes will be counted)
+aligning 1000 candidate patches ...
+  aligned 200/1000  aligned 400/1000  aligned 600/1000  aligned 800/1000  aligned 1000/1000
+wrote ../phase4_out_1YCR_crystalpep (1000 ranked)
+
+rank binder                  score  desc_dist  icp_fit  contacts clashes
+   1 MDM2Q00987_A            0.998      1.527    0.780        81       4
+   2 MDM2Q00987_A            0.998      1.614    0.820        77       4
+   3 MDM2Q00987_A            0.998      1.894    0.790        80       4
+   4 MDM2Q00987_A            0.998      1.748    0.710        78       5
+   5 MDM2Q00987_A            0.998      1.112    0.840        77       2
+   6 MDM2Q00987_A            0.997      1.784    0.650        75       6
+   7 MDM2Q00987_A            0.997      1.707    0.670        75       5
+   8 MDM2Q00987_A            0.997      1.502    0.830        80       3
+   9 MDM2Q00987_A            0.997      1.050    0.780        76       9
+  10 MDM2Q00987_A            0.997      1.078    0.770        77       5
+  11 MDM2Q00987_A            0.997      1.716    0.629        81       6
+  12 MDM2Q00987_A            0.997      1.823    0.805        77       4
+  13 MDM2Q00987_A            0.997      1.222    0.670        79       5
+  14 MDM2Q00987_A            0.996      1.417    0.820        78       3
+  15 MDM2Q00987_A            0.996      1.421    0.740        88       4
+
+best score per binder:
+  MDM2Q00987_A            0.998
+  MDM4O15151_A            0.958
+  S100A4P26447_A          0.718
+  MUL1Q969V5_A            0.655
+  S100BP04271_A           0.526
+  TAF9Q16594_A            0.460
+  TFB1P32776_A            0.371
+  HMGB1P09429_A           0.096
+  RPA70P27694_A           0.005

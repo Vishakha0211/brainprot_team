@@ -1,0 +1,158 @@
+{
+ "binder": "MDM2Q00987_A",
+ "reference": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\reference\\1YCR_real.pdb",
+ "peptide_rmsd": 2.6730422880399747,
+ "model_vs_crystal_rmsd": 0.49071219847971714,
+ "T_true": [
+  [
+   -0.995092580061895,
+   0.055054389986741725,
+   0.08221782804811113,
+   -3.163709645673584
+  ],
+  [
+   0.08434850282775465,
+   0.9063823747278622,
+   0.41395207555150426,
+   4.767216454907397
+  ],
+  [
+   -0.05173091122798005,
+   0.4188555895841309,
+   -0.9065781311600527,
+   -17.710697385967038
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "n_target_interface": 474,
+ "n_binder_interface": 524,
+ "best_true_desc_dist": 0.8953874707221985,
+ "desc_rank_in_considered_pool": 3,
+ "centers_in_true_interface": [
+  19,
+  39,
+  112,
+  165,
+  217,
+  251,
+  265,
+  321,
+  462,
+  501
+ ],
+ "probes": [
+  {
+   "target_vertex": 251,
+   "binder_vertex": 1397,
+   "desc_dist": 0.8953874707221985,
+   "score_true_placement": 0.0032317125162938504,
+   "score_after_fitting": 0.4992171532911677,
+   "icp_fitness": 0.6781609195402298,
+   "rmsd_fit_vs_true": 23.862345056075572
+  },
+  {
+   "target_vertex": 321,
+   "binder_vertex": 2182,
+   "desc_dist": 0.9577010869979858,
+   "score_true_placement": 0.0025535048545734106,
+   "score_after_fitting": 0.32784041027918964,
+   "icp_fitness": 0.7070707070707071,
+   "rmsd_fit_vs_true": 22.995034113886163
+  },
+  {
+   "target_vertex": 39,
+   "binder_vertex": 462,
+   "desc_dist": 0.9992740750312805,
+   "score_true_placement": 0.002266794827782274,
+   "score_after_fitting": 0.021920964882067382,
+   "icp_fitness": 0.4895833333333333,
+   "rmsd_fit_vs_true": 8.04342832744613
+  },
+  {
+   "target_vertex": 265,
+   "binder_vertex": 462,
+   "desc_dist": 1.0090129375457764,
+   "score_true_placement": 0.002065118335986414,
+   "score_after_fitting": 0.5020996180959814,
+   "icp_fitness": 0.6875,
+   "rmsd_fit_vs_true": 13.175972639834248
+  },
+  {
+   "target_vertex": 217,
+   "binder_vertex": 1,
+   "desc_dist": 1.0221315622329712,
+   "score_true_placement": 0.00327203764543287,
+   "score_after_fitting": 0.0006711232226970439,
+   "icp_fitness": 0.49382716049382713,
+   "rmsd_fit_vs_true": 5.281348561360806
+  },
+  {
+   "target_vertex": 19,
+   "binder_vertex": 1397,
+   "desc_dist": 1.0349302291870117,
+   "score_true_placement": 0.0032317125162938504,
+   "score_after_fitting": 0.5149707580129358,
+   "icp_fitness": 0.5287356321839081,
+   "rmsd_fit_vs_true": 22.765440844598235
+  },
+  {
+   "target_vertex": 462,
+   "binder_vertex": 1397,
+   "desc_dist": 1.034952998161316,
+   "score_true_placement": 0.0035075820553997724,
+   "score_after_fitting": 0.25748411404658494,
+   "icp_fitness": 0.6551724137931034,
+   "rmsd_fit_vs_true": 17.796420754409876
+  },
+  {
+   "target_vertex": 501,
+   "binder_vertex": 2182,
+   "desc_dist": 1.042962908744812,
+   "score_true_placement": 0.002602109547837526,
+   "score_after_fitting": 0.07597989308276809,
+   "icp_fitness": 0.5858585858585859,
+   "rmsd_fit_vs_true": 23.678479818370427
+  },
+  {
+   "target_vertex": 165,
+   "binder_vertex": 1397,
+   "desc_dist": 1.0474010705947876,
+   "score_true_placement": 0.0032317125162938504,
+   "score_after_fitting": 0.14326678933636788,
+   "icp_fitness": 0.6091954022988506,
+   "rmsd_fit_vs_true": 23.629948399472468
+  },
+  {
+   "target_vertex": 112,
+   "binder_vertex": 2182,
+   "desc_dist": 1.0580090284347534,
+   "score_true_placement": 0.002664509346143112,
+   "score_after_fitting": 0.3583163275172995,
+   "icp_fitness": 0.6464646464646465,
+   "rmsd_fit_vs_true": 22.753489721799394
+  },
+  {
+   "target_vertex": 72,
+   "binder_vertex": 2182,
+   "desc_dist": 1.09174382686615,
+   "score_true_placement": 0.002664509346143112,
+   "score_after_fitting": 0.030813840630503152,
+   "icp_fitness": 0.35353535353535354,
+   "rmsd_fit_vs_true": 15.582509373582274
+  },
+  {
+   "target_vertex": 530,
+   "binder_vertex": 2182,
+   "desc_dist": 1.0970957279205322,
+   "score_true_placement": 0.000995409979664769,
+   "score_after_fitting": 0.18690908190428063,
+   "icp_fitness": 0.5252525252525253,
+   "rmsd_fit_vs_true": 23.007030703091882
+  }
+ ]
+}

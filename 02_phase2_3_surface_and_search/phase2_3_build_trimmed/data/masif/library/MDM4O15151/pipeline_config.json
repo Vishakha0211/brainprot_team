@@ -1,0 +1,11 @@
+{
+  "hydropathy": {
+    "SEP": -3.5
+  },
+  "phosphate_oxygens": [
+    "O1P",
+    "O2P",
+    "O3P"
+  ],
+  "phosphate_charge": -2
+}

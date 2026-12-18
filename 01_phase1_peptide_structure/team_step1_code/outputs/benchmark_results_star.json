@@ -1,0 +1,159 @@
+[
+  {
+    "pdb_id": "1YCR",
+    "peptide_seq": "ETFSDLWKLLPEN",
+    "binder_name": "MDM2",
+    "peptide_chain": "B",
+    "binder_chain": "A",
+    "ptm_info": "None",
+    "peptide_center_of_mass": [
+      25.42080527280284,
+      -25.135265468496137,
+      -7.92108850458027
+    ],
+    "affinity": "600 nM",
+    "affinity_source": "Kussie et al., 1996",
+    "peptide_atoms_before_filter": 113,
+    "peptide_atoms_after_filter": 113,
+    "binder_atoms": 705,
+    "peptide_completeness": {
+      "expected": "ETFSDLWKLLPEN",
+      "observed": "ETFSDLWKLLPEN",
+      "expected_length": 13,
+      "observed_length": 13,
+      "missing_count": 0,
+      "is_complete": true,
+      "residue_details": [
+        "GLU",
+        "THR",
+        "PHE",
+        "SER",
+        "ASP",
+        "LEU",
+        "TRP",
+        "LYS",
+        "LEU",
+        "LEU",
+        "PRO",
+        "GLU",
+        "ASN"
+      ]
+    },
+    "uniprot_id": "Q00987",
+    "uniprot_info": {
+      "uniprot_id": "Q00987",
+      "protein_name": "E3 ubiquitin-protein ligase Mdm2",
+      "gene_name": "MDM2",
+      "organism": "Homo sapiens",
+      "sequence_length": 491,
+      "function": "E3 ubiquitin-protein ligase that mediates ubiquitination of p53/TP53, leading to its degradation by the proteasome (PubMed:29681526, PubMed:21317885). Inhibits p53/TP53- and p73/TP73-mediated cell cyc...",
+      "keywords": [
+        "3D-structure",
+        "Alternative splicing",
+        "Apoptosis",
+        "Cytoplasm",
+        "Host-virus interaction"
+      ]
+    }
+  },
+  {
+    "pdb_id": "1KL5",
+    "peptide_seq": "WSHPQFEK",
+    "binder_name": "Strep-Tactin",
+    "peptide_chain": "H",
+    "binder_chain": "A",
+    "ptm_info": "None",
+    "peptide_center_of_mass": [
+      11.838272814317182,
+      -18.051872738924892,
+      22.1441818930886
+    ],
+    "affinity": "Not available",
+    "affinity_source": "Skerra et al.",
+    "peptide_atoms_before_filter": 57,
+    "peptide_atoms_after_filter": 55,
+    "binder_atoms": 948,
+    "peptide_completeness": {
+      "expected": "WSHPQFEK",
+      "observed": "HPQFEK",
+      "expected_length": 8,
+      "observed_length": 6,
+      "missing_count": 2,
+      "is_complete": false,
+      "residue_details": [
+        "HIS",
+        "PRO",
+        "GLN",
+        "PHE",
+        "GLU",
+        "LYS"
+      ]
+    },
+    "uniprot_id": "P22629",
+    "uniprot_info": {
+      "uniprot_id": "P22629",
+      "protein_name": "Streptavidin",
+      "gene_name": "",
+      "organism": "Streptomyces avidinii",
+      "sequence_length": 183,
+      "function": "The biological function of streptavidin is not known. Forms a strong non-covalent specific complex with biotin (one molecule of biotin per subunit of streptavidin)",
+      "keywords": [
+        "3D-structure",
+        "Biotin",
+        "Direct protein sequencing",
+        "Secreted",
+        "Signal"
+      ]
+    }
+  },
+  {
+    "pdb_id": "1YWT",
+    "peptide_seq": "RLSYpSTP",
+    "binder_name": "14-3-3",
+    "peptide_chain": "C",
+    "binder_chain": "A",
+    "ptm_info": "Phosphorylated serine (SEP)",
+    "peptide_center_of_mass": [
+      26.2466801071167,
+      40.65920013427734,
+      63.178860092163085
+    ],
+    "affinity": "100 nM",
+    "affinity_source": "Yaffe et al., 1997",
+    "peptide_atoms_before_filter": 50,
+    "peptide_atoms_after_filter": 50,
+    "binder_atoms": 1793,
+    "peptide_completeness": {
+      "expected": "RLSYpSTP",
+      "observed": "SHSYPA",
+      "expected_length": 8,
+      "observed_length": 6,
+      "missing_count": 2,
+      "is_complete": false,
+      "residue_details": [
+        "SER",
+        "HIS",
+        "SEP",
+        "TYR",
+        "PRO",
+        "ALA"
+      ]
+    },
+    "uniprot_id": "Q04917",
+    "uniprot_info": {
+      "uniprot_id": "Q04917",
+      "protein_name": "14-3-3 protein eta",
+      "gene_name": "YWHAH",
+      "organism": "Homo sapiens",
+      "sequence_length": 246,
+      "function": "Adapter protein implicated in the regulation of a large spectrum of both general and specialized signaling pathways. Binds to a large number of partners, usually by recognition of a phosphoserine or p...",
+      "keywords": [
+        "3D-structure",
+        "Acetylation",
+        "Direct protein sequencing",
+        "Phosphoprotein",
+        "Proteomics identification"
+      ]
+    }
+  }
+]

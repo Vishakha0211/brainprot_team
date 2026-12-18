@@ -1,0 +1,1608 @@
+
+RUNNING MASIF TRACK
+======================================================================
+
+CHECKING DOCKER
+======================================================================
+Docker engine is running.
+MaSIF Docker image is ready.
+
+VALIDATING PEPTIDE STRUCTURE (MASIF STEP 1)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\predicted\1YCR_peptide_predicted.pdb
+Atoms: 127
+Chains: ['A']
+No modified residues
+Step 1 PASS
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\predicted\1YCR_peptide_predicted.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCR
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 121 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 121
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCR\00-raw_pdbs\1YCR.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: 1YCR_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 4181 | regular mesh vertices: 592
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCR_A
+Vertices: 592
+Faces: 1180
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCR\mesh_1YCR_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: 1YCR_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 592, 'charge_min': -121.0178, 'charge_max': 34.26505, 'hbond_min': -0.9718449957899906, 'hbond_max': 0.8541603572760752, 'hphob_min': -3.900000000000001, 'hphob_max': 3.8000000000000007, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCR_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCR\01-benchmark_surfaces\1YCR_A.ply
+Vertices: 592
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: 1YCR_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+1YCR_A
+Reading data from input ply surface files.
+Dijkstra took 0.65s
+Only MDS time: 9.50s
+Full loop time: 14.53s
+MDS took 14.53s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCR_A
+Patches: 592
+Patch input shape: (592, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCR\04b-precomputation_12A\precomputation\1YCR_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: 1YCR_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 03:48:54.035269: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+1YCR_A
+Data loading time: 0.14s
+Running time: 4.63s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCR_A
+Descriptors: 592 x 80
+
+TARGET INVERTED (MASIF STEP 7)
+======================================================================
+Inverted descriptors: (592, 80)
+Mean distance straight vs inverted: 4.391
+
+BUILDING SCAFFOLD LIBRARY (MASIF STEP 8)
+======================================================================
+
+Scaffold 1/9: HMGB1_P09429.pdb -> HMGB1P09429
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\HMGB1_P09429.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\HMGB1P09429
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 650 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 650
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\HMGB1P09429\00-raw_pdbs\HMGB1P09429.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: HMGB1P09429_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 17808 | regular mesh vertices: 2473
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: HMGB1P09429_A
+Vertices: 2473
+Faces: 4942
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\HMGB1P09429\mesh_HMGB1P09429_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: HMGB1P09429_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 2473, 'charge_min': -135.0804, 'charge_max': 79.5276, 'hbond_min': -0.9965498923896394, 'hbond_max': 0.9819236291377644, 'hphob_min': -4.500000000000002, 'hphob_max': 4.500000000000001, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: HMGB1P09429_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\HMGB1P09429\01-benchmark_surfaces\HMGB1P09429_A.ply
+Vertices: 2473
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: HMGB1P09429_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+HMGB1P09429_A
+Reading data from input ply surface files.
+Dijkstra took 3.15s
+Only MDS time: 59.68s
+Full loop time: 95.61s
+MDS took 95.61s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: HMGB1P09429_A
+Patches: 2473
+Patch input shape: (2473, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\HMGB1P09429\04b-precomputation_12A\precomputation\HMGB1P09429_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: HMGB1P09429_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 03:50:07.996755: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+HMGB1P09429_A
+Data loading time: 0.45s
+Running time: 15.66s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: HMGB1P09429_A
+Descriptors: 2473 x 80
+
+Scaffold 2/9: MDM2_Q00987.pdb -> MDM2Q00987
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MDM2_Q00987.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM2Q00987
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 742 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 742
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM2Q00987\00-raw_pdbs\MDM2Q00987.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: MDM2Q00987_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 15986 | regular mesh vertices: 2192
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM2Q00987_A
+Vertices: 2192
+Faces: 4380
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM2Q00987\mesh_MDM2Q00987_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: MDM2Q00987_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 2192, 'charge_min': -214.2548, 'charge_max': 78.35988, 'hbond_min': -0.9941185785283405, 'hbond_max': 0.9169594569541644, 'hphob_min': -4.500000000000002, 'hphob_max': 4.500000000000001, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM2Q00987_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM2Q00987\01-benchmark_surfaces\MDM2Q00987_A.ply
+Vertices: 2192
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: MDM2Q00987_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+MDM2Q00987_A
+Reading data from input ply surface files.
+Dijkstra took 2.66s
+Only MDS time: 57.58s
+Full loop time: 89.54s
+MDS took 89.54s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM2Q00987_A
+Patches: 2192
+Patch input shape: (2192, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM2Q00987\04b-precomputation_12A\precomputation\MDM2Q00987_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: MDM2Q00987_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 03:51:29.277452: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+MDM2Q00987_A
+Data loading time: 0.58s
+Running time: 15.55s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM2Q00987_A
+Descriptors: 2192 x 80
+
+Scaffold 3/9: MDM4_O15151.pdb -> MDM4O15151
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MDM4_O15151.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM4O15151
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 690 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 690
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM4O15151\00-raw_pdbs\MDM4O15151.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: MDM4O15151_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 14869 | regular mesh vertices: 2084
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM4O15151_A
+Vertices: 2084
+Faces: 4166
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM4O15151\mesh_MDM4O15151_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: MDM4O15151_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 2084, 'charge_min': -95.58927, 'charge_max': 102.9232, 'hbond_min': -0.9653789036979131, 'hbond_max': 0.9651948872146494, 'hphob_min': -4.500000000000001, 'hphob_max': 4.500000000000001, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM4O15151_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM4O15151\01-benchmark_surfaces\MDM4O15151_A.ply
+Vertices: 2084
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: MDM4O15151_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+MDM4O15151_A
+Reading data from input ply surface files.
+Dijkstra took 2.70s
+Only MDS time: 29.80s
+Full loop time: 46.94s
+MDS took 46.94s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM4O15151_A
+Patches: 2084
+Patch input shape: (2084, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MDM4O15151\04b-precomputation_12A\precomputation\MDM4O15151_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: MDM4O15151_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 03:52:49.479879: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+MDM4O15151_A
+Data loading time: 0.54s
+Running time: 14.23s
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: MDM4O15151_A
+Descriptors: 2084 x 80
+
+Scaffold 4/9: MUL1_Q969V5.pdb -> MUL1Q969V5
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MUL1_Q969V5.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MUL1Q969V5
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 2319 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 2319
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MUL1Q969V5\00-raw_pdbs\MUL1Q969V5.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: MUL1Q969V5_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 54134 | regular mesh vertices: 7396
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: MUL1Q969V5_A
+Vertices: 7396
+Faces: 14788
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MUL1Q969V5\mesh_MUL1Q969V5_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: MUL1Q969V5_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 7396, 'charge_min': -146.5929, 'charge_max': 57.7995, 'hbond_min': -0.9999052871317138, 'hbond_max': 0.9955328296239211, 'hphob_min': -4.500000000000002, 'hphob_max': 4.500000000000001, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: MUL1Q969V5_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MUL1Q969V5\01-benchmark_surfaces\MUL1Q969V5_A.ply
+Vertices: 7396
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: MUL1Q969V5_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+MUL1Q969V5_A
+Reading data from input ply surface files.
+Dijkstra took 11.51s
+Only MDS time: 176.32s
+Full loop time: 281.36s
+MDS took 281.36s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: MUL1Q969V5_A
+Patches: 7396
+Patch input shape: (7396, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\MUL1Q969V5\04b-precomputation_12A\precomputation\MUL1Q969V5_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: MUL1Q969V5_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 03:56:21.684971: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+MUL1Q969V5_A
+Data loading time: 1.47s
+Running time: 45.81s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: MUL1Q969V5_A
+Descriptors: 7396 x 80
+
+Scaffold 5/9: RPA70_P27694.pdb -> RPA70P27694
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\RPA70_P27694.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\RPA70P27694
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 1369 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 1369
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\RPA70P27694\00-raw_pdbs\RPA70P27694.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: RPA70P27694_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 30596 | regular mesh vertices: 4259
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: RPA70P27694_A
+Vertices: 4259
+Faces: 8514
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\RPA70P27694\mesh_RPA70P27694_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: RPA70P27694_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 4259, 'charge_min': -97.27271, 'charge_max': 107.2942, 'hbond_min': -0.9849903286808318, 'hbond_max': 0.9984121327245836, 'hphob_min': -4.500000000000002, 'hphob_max': 4.500000000000002, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: RPA70P27694_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\RPA70P27694\01-benchmark_surfaces\RPA70P27694_A.ply
+Vertices: 4259
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: RPA70P27694_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+RPA70P27694_A
+Reading data from input ply surface files.
+Dijkstra took 6.07s
+Only MDS time: 66.93s
+Full loop time: 106.77s
+MDS took 106.77s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: RPA70P27694_A
+Patches: 4259
+Patch input shape: (4259, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\RPA70P27694\04b-precomputation_12A\precomputation\RPA70P27694_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: RPA70P27694_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 03:58:47.338892: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+RPA70P27694_A
+Data loading time: 0.86s
+Running time: 25.77s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: RPA70P27694_A
+Descriptors: 4259 x 80
+
+Scaffold 6/9: S100A4_P26447.pdb -> S100A4P26447
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\S100A4_P26447.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\S100A4P26447
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 375 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 375
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\S100A4P26447\00-raw_pdbs\S100A4P26447.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: S100A4P26447_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 10067 | regular mesh vertices: 1430
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: S100A4P26447_A
+Vertices: 1430
+Faces: 2856
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\S100A4P26447\mesh_S100A4P26447_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: S100A4P26447_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 1430, 'charge_min': -171.59, 'charge_max': 84.51999, 'hbond_min': -0.989288684529692, 'hbond_max': 0.9243533964013841, 'hphob_min': -4.500000000000001, 'hphob_max': 4.200000000000001, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: S100A4P26447_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\S100A4P26447\01-benchmark_surfaces\S100A4P26447_A.ply
+Vertices: 1430
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: S100A4P26447_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+S100A4P26447_A
+Reading data from input ply surface files.
+Dijkstra took 1.71s
+Only MDS time: 37.66s
+Full loop time: 59.95s
+MDS took 59.95s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: S100A4P26447_A
+Patches: 1430
+Patch input shape: (1430, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\S100A4P26447\04b-precomputation_12A\precomputation\S100A4P26447_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: S100A4P26447_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 04:00:04.518019: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+S100A4P26447_A
+Data loading time: 0.21s
+Running time: 9.80s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: S100A4P26447_A
+Descriptors: 1430 x 80
+
+Scaffold 7/9: S100B_P04271.pdb -> S100BP04271
+----------------------------------------------------------------------
+Already built; skipping.
+
+Scaffold 8/9: TAF9_Q16594.pdb -> TAF9Q16594
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\TAF9_Q16594.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TAF9Q16594
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 812 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 812
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TAF9Q16594\00-raw_pdbs\TAF9Q16594.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: TAF9Q16594_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 23907 | regular mesh vertices: 3320
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: TAF9Q16594_A
+Vertices: 3320
+Faces: 6636
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TAF9Q16594\mesh_TAF9Q16594_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: TAF9Q16594_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 3320, 'charge_min': -141.696, 'charge_max': 99.25049, 'hbond_min': -0.9879911717459049, 'hbond_max': 0.9538040369467491, 'hphob_min': -4.500000000000001, 'hphob_max': 4.500000000000001, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: TAF9Q16594_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TAF9Q16594\01-benchmark_surfaces\TAF9Q16594_A.ply
+Vertices: 3320
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: TAF9Q16594_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+TAF9Q16594_A
+Reading data from input ply surface files.
+Dijkstra took 4.31s
+Only MDS time: 104.24s
+Full loop time: 161.03s
+MDS took 161.03s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: TAF9Q16594_A
+Patches: 3320
+Patch input shape: (3320, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TAF9Q16594\04b-precomputation_12A\precomputation\TAF9Q16594_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: TAF9Q16594_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 04:01:44.820760: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+TAF9Q16594_A
+Data loading time: 0.70s
+Running time: 21.69s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: TAF9Q16594_A
+Descriptors: 3320 x 80
+
+Scaffold 9/9: TFB1_P32776.pdb -> TFB1P32776
+----------------------------------------------------------------------
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\TFB1_P32776.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TFB1P32776
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 767 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 767
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TFB1P32776\00-raw_pdbs\TFB1P32776.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: TFB1P32776_A
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 19975 | regular mesh vertices: 2685
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: TFB1P32776_A
+Vertices: 2685
+Faces: 5374
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TFB1P32776\mesh_TFB1P32776_A.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: TFB1P32776_A
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 2685, 'charge_min': -107.4833, 'charge_max': 107.1169, 'hbond_min': -0.9948244183971883, 'hbond_max': 0.9250554135515718, 'hphob_min': -4.500000000000002, 'hphob_max': 4.500000000000001, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: TFB1P32776_A
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TFB1P32776\01-benchmark_surfaces\TFB1P32776_A.ply
+Vertices: 2685
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: TFB1P32776_A
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+TFB1P32776_A
+Reading data from input ply surface files.
+Dijkstra took 3.73s
+Only MDS time: 59.46s
+Full loop time: 94.57s
+MDS took 94.57s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: TFB1P32776_A
+Patches: 2685
+Patch input shape: (2685, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\TFB1P32776\04b-precomputation_12A\precomputation\TFB1P32776_A
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: TFB1P32776_A
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 04:03:19.641639: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+TFB1P32776_A
+Data loading time: 0.61s
+Running time: 17.61s
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: TFB1P32776_A
+Descriptors: 2685 x 80
+
+SCAFFOLD LIBRARY OBTAINED SUCCESFULLY
+======================================================================
+Scaffolds: 9 built, 0 failed
+Index file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\library\library_index.csv
+No PTM found: searching with every target vertex.
+
+SEARCHING SCAFFOLD LIBRARY (MASIF STEP 9)
+======================================================================
+
+LIBRARY SEARCH FINISHED SUCCESFULLY
+======================================================================
+Scaffolds searched: 9
+Scaffolds kept: 9
+Results file: data\masif\1YCR\search_results_1YCR_A.csv
+Vertex pairs kept: 1500 | file: data\masif\1YCR\search_pairs_1YCR_A.csv
+Pairs per scaffold: MDM2Q00987 362, MUL1Q969V5 280, S100BP04271 233, MDM4O15151 172, RPA70P27694 169, TFB1P32776 137, HMGB1P09429 81, TAF9Q16594 48, S100A4P26447 18
+#1 MDM2Q00987 (MDM2_Q00987.pdb) | distance 0.872
+#2 S100BP04271 (S100B_P04271.pdb) | distance 1.058
+#3 MDM4O15151 (MDM4_O15151.pdb) | distance 1.104
+#4 MUL1Q969V5 (MUL1_Q969V5.pdb) | distance 1.151
+#5 RPA70P27694 (RPA70_P27694.pdb) | distance 1.199
+
+Known binder MDM2: rank 1 of 9 | distance 0.872
+mesg: ttyname failed: Inappropriate ioctl for device
+HMGB1P09429_A
+Reading data from input ply surface files.
+Dijkstra took 2.22s
+Only MDS time: 5.18s
+Full loop time: 9.88s
+MDS took 9.88s
+mesg: ttyname failed: Inappropriate ioctl for device
+MDM2Q00987_A
+Reading data from input ply surface files.
+Dijkstra took 1.50s
+Only MDS time: 4.57s
+Full loop time: 8.69s
+MDS took 8.69s
+mesg: ttyname failed: Inappropriate ioctl for device
+MDM4O15151_A
+Reading data from input ply surface files.
+Dijkstra took 1.45s
+Only MDS time: 4.23s
+Full loop time: 8.16s
+MDS took 8.16s
+mesg: ttyname failed: Inappropriate ioctl for device
+MUL1Q969V5_A
+Reading data from input ply surface files.
+Dijkstra took 5.82s
+Only MDS time: 15.45s
+Full loop time: 30.08s
+MDS took 30.08s
+mesg: ttyname failed: Inappropriate ioctl for device
+RPA70P27694_A
+Reading data from input ply surface files.
+Dijkstra took 3.04s
+Only MDS time: 8.84s
+Full loop time: 16.99s
+MDS took 16.99s
+mesg: ttyname failed: Inappropriate ioctl for device
+S100A4P26447_A
+Reading data from input ply surface files.
+Dijkstra took 0.93s
+Only MDS time: 2.00s
+Full loop time: 3.81s
+MDS took 3.81s
+mesg: ttyname failed: Inappropriate ioctl for device
+TAF9Q16594_A
+Reading data from input ply surface files.
+Dijkstra took 2.29s
+Only MDS time: 6.85s
+Full loop time: 13.12s
+MDS took 13.12s
+mesg: ttyname failed: Inappropriate ioctl for device
+TFB1P32776_A
+Reading data from input ply surface files.
+Dijkstra took 2.02s
+Only MDS time: 5.79s
+Full loop time: 11.05s
+MDS took 11.05s

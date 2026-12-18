@@ -1,0 +1,1171 @@
+{
+ "binder": "MDM2Q00987_A",
+ "reference": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export\\reference\\1YCR_real.pdb",
+ "peptide_rmsd": 2.6730422880399747,
+ "residues_matched": 85,
+ "n_interface_residues": 32,
+ "poses": [
+  {
+   "rank": 5,
+   "nn_score": 0.4068111187135836,
+   "binder_vertex": 15727,
+   "target_center": 583,
+   "rmsd_all_ca": 34.3683264264477,
+   "rmsd_interface": 30.115382788547073
+  },
+  {
+   "rank": 18,
+   "nn_score": 0.16075122321886326,
+   "binder_vertex": 13040,
+   "target_center": 318,
+   "rmsd_all_ca": 18.808926255337333,
+   "rmsd_interface": 18.633449435383515
+  },
+  {
+   "rank": 33,
+   "nn_score": 0.10386609564264886,
+   "binder_vertex": 13597,
+   "target_center": 567,
+   "rmsd_all_ca": 24.74412313578478,
+   "rmsd_interface": 18.215595143781435
+  },
+  {
+   "rank": 34,
+   "nn_score": 0.10224861936649468,
+   "binder_vertex": 13866,
+   "target_center": 122,
+   "rmsd_all_ca": 32.363627977317265,
+   "rmsd_interface": 30.20889006431349
+  },
+  {
+   "rank": 44,
+   "nn_score": 0.08554080419264927,
+   "binder_vertex": 6461,
+   "target_center": 122,
+   "rmsd_all_ca": 25.361123734159698,
+   "rmsd_interface": 19.030667697372774
+  },
+  {
+   "rank": 47,
+   "nn_score": 0.0820852304917586,
+   "binder_vertex": 6461,
+   "target_center": 567,
+   "rmsd_all_ca": 25.344970958230977,
+   "rmsd_interface": 18.569634931525066
+  },
+  {
+   "rank": 49,
+   "nn_score": 0.07941323508680892,
+   "binder_vertex": 12748,
+   "target_center": 122,
+   "rmsd_all_ca": 33.50228567505539,
+   "rmsd_interface": 30.450348868883772
+  },
+  {
+   "rank": 56,
+   "nn_score": 0.06387169807040746,
+   "binder_vertex": 2061,
+   "target_center": 318,
+   "rmsd_all_ca": 18.11722964716196,
+   "rmsd_interface": 17.754164634598336
+  },
+  {
+   "rank": 58,
+   "nn_score": 0.061603166330121466,
+   "binder_vertex": 5769,
+   "target_center": 122,
+   "rmsd_all_ca": 28.916688325785472,
+   "rmsd_interface": 20.794730277710606
+  },
+  {
+   "rank": 59,
+   "nn_score": 0.061217780908944266,
+   "binder_vertex": 14570,
+   "target_center": 412,
+   "rmsd_all_ca": 35.856170616683976,
+   "rmsd_interface": 32.88449683532204
+  },
+  {
+   "rank": 86,
+   "nn_score": 0.045075015572819406,
+   "binder_vertex": 5643,
+   "target_center": 412,
+   "rmsd_all_ca": 35.86464621955227,
+   "rmsd_interface": 32.94836519852829
+  },
+  {
+   "rank": 101,
+   "nn_score": 0.03861086019550226,
+   "binder_vertex": 7872,
+   "target_center": 567,
+   "rmsd_all_ca": 34.55514516564822,
+   "rmsd_interface": 29.815503825879002
+  },
+  {
+   "rank": 107,
+   "nn_score": 0.0376099683215112,
+   "binder_vertex": 11142,
+   "target_center": 122,
+   "rmsd_all_ca": 30.721438885827475,
+   "rmsd_interface": 29.85038513849407
+  },
+  {
+   "rank": 110,
+   "nn_score": 0.037066541581638905,
+   "binder_vertex": 15404,
+   "target_center": 122,
+   "rmsd_all_ca": 32.692471560872875,
+   "rmsd_interface": 29.051002534030115
+  },
+  {
+   "rank": 111,
+   "nn_score": 0.03698517555736295,
+   "binder_vertex": 17112,
+   "target_center": 412,
+   "rmsd_all_ca": 42.552874472095354,
+   "rmsd_interface": 46.64941594198591
+  },
+  {
+   "rank": 136,
+   "nn_score": 0.030421671929280535,
+   "binder_vertex": 16902,
+   "target_center": 3,
+   "rmsd_all_ca": 31.844861620018627,
+   "rmsd_interface": 25.748662149153212
+  },
+  {
+   "rank": 143,
+   "nn_score": 0.02933056915917518,
+   "binder_vertex": 383,
+   "target_center": 48,
+   "rmsd_all_ca": 50.13832104698608,
+   "rmsd_interface": 50.848151745903905
+  },
+  {
+   "rank": 157,
+   "nn_score": 0.02553572428292357,
+   "binder_vertex": 3327,
+   "target_center": 122,
+   "rmsd_all_ca": 32.975261809590556,
+   "rmsd_interface": 34.84344605110542
+  },
+  {
+   "rank": 163,
+   "nn_score": 0.024438650939691862,
+   "binder_vertex": 13040,
+   "target_center": 567,
+   "rmsd_all_ca": 31.869644217884833,
+   "rmsd_interface": 30.191479892341302
+  },
+  {
+   "rank": 164,
+   "nn_score": 0.024400233443095627,
+   "binder_vertex": 6610,
+   "target_center": 412,
+   "rmsd_all_ca": 43.30448269416833,
+   "rmsd_interface": 36.210900434147966
+  },
+  {
+   "rank": 172,
+   "nn_score": 0.02288309400462994,
+   "binder_vertex": 16934,
+   "target_center": 567,
+   "rmsd_all_ca": 33.92263829947746,
+   "rmsd_interface": 33.392282476891666
+  },
+  {
+   "rank": 178,
+   "nn_score": 0.02251210634837849,
+   "binder_vertex": 4252,
+   "target_center": 85,
+   "rmsd_all_ca": 42.2518359665133,
+   "rmsd_interface": 43.203686541004615
+  },
+  {
+   "rank": 180,
+   "nn_score": 0.022235204726602283,
+   "binder_vertex": 5769,
+   "target_center": 567,
+   "rmsd_all_ca": 29.02320028241468,
+   "rmsd_interface": 21.12170832753457
+  },
+  {
+   "rank": 186,
+   "nn_score": 0.021453284771564638,
+   "binder_vertex": 8460,
+   "target_center": 122,
+   "rmsd_all_ca": 28.083323656832302,
+   "rmsd_interface": 24.25516785696304
+  },
+  {
+   "rank": 192,
+   "nn_score": 0.020903375782679857,
+   "binder_vertex": 13115,
+   "target_center": 122,
+   "rmsd_all_ca": 30.87940182077903,
+   "rmsd_interface": 33.25790939835222
+  },
+  {
+   "rank": 198,
+   "nn_score": 0.020237279045740634,
+   "binder_vertex": 17601,
+   "target_center": 412,
+   "rmsd_all_ca": 49.14964683141047,
+   "rmsd_interface": 48.58135709072721
+  },
+  {
+   "rank": 205,
+   "nn_score": 0.01955807406266889,
+   "binder_vertex": 12748,
+   "target_center": 567,
+   "rmsd_all_ca": 33.64843784768837,
+   "rmsd_interface": 30.208205552404035
+  },
+  {
+   "rank": 215,
+   "nn_score": 0.018536014270149958,
+   "binder_vertex": 9600,
+   "target_center": 567,
+   "rmsd_all_ca": 32.73609662153137,
+   "rmsd_interface": 30.150620854181252
+  },
+  {
+   "rank": 216,
+   "nn_score": 0.01840611096087309,
+   "binder_vertex": 6956,
+   "target_center": 3,
+   "rmsd_all_ca": 29.36262112928471,
+   "rmsd_interface": 27.669301351813044
+  },
+  {
+   "rank": 219,
+   "nn_score": 0.01801607778303606,
+   "binder_vertex": 5257,
+   "target_center": 122,
+   "rmsd_all_ca": 33.50981921805194,
+   "rmsd_interface": 35.21699971205654
+  },
+  {
+   "rank": 225,
+   "nn_score": 0.017445624930966915,
+   "binder_vertex": 14829,
+   "target_center": 347,
+   "rmsd_all_ca": 22.219924981207555,
+   "rmsd_interface": 21.98468352412689
+  },
+  {
+   "rank": 237,
+   "nn_score": 0.016381156491887153,
+   "binder_vertex": 4276,
+   "target_center": 318,
+   "rmsd_all_ca": 39.36870626191642,
+   "rmsd_interface": 34.16305041662085
+  },
+  {
+   "rank": 239,
+   "nn_score": 0.01632824160541496,
+   "binder_vertex": 2889,
+   "target_center": 567,
+   "rmsd_all_ca": 53.60176312353035,
+   "rmsd_interface": 47.09463044081262
+  },
+  {
+   "rank": 251,
+   "nn_score": 0.015057370454310598,
+   "binder_vertex": 13597,
+   "target_center": 475,
+   "rmsd_all_ca": 18.548244651781825,
+   "rmsd_interface": 14.236208418681489
+  },
+  {
+   "rank": 252,
+   "nn_score": 0.014816918726635889,
+   "binder_vertex": 2061,
+   "target_center": 122,
+   "rmsd_all_ca": 25.994064516559288,
+   "rmsd_interface": 17.48633994894906
+  },
+  {
+   "rank": 254,
+   "nn_score": 0.014609041128730753,
+   "binder_vertex": 4871,
+   "target_center": 48,
+   "rmsd_all_ca": 33.84035134567686,
+   "rmsd_interface": 30.44476078073665
+  },
+  {
+   "rank": 270,
+   "nn_score": 0.01315768316128915,
+   "binder_vertex": 11218,
+   "target_center": 85,
+   "rmsd_all_ca": 38.03236797217593,
+   "rmsd_interface": 40.85624593603848
+  },
+  {
+   "rank": 287,
+   "nn_score": 0.011370626443990763,
+   "binder_vertex": 8903,
+   "target_center": 48,
+   "rmsd_all_ca": 52.14553760618442,
+   "rmsd_interface": 50.30453046999953
+  },
+  {
+   "rank": 292,
+   "nn_score": 0.011163329016906504,
+   "binder_vertex": 13505,
+   "target_center": 475,
+   "rmsd_all_ca": 19.27780273399809,
+   "rmsd_interface": 22.794227373319913
+  },
+  {
+   "rank": 304,
+   "nn_score": 0.01076946134302126,
+   "binder_vertex": 16990,
+   "target_center": 583,
+   "rmsd_all_ca": 26.890884208103056,
+   "rmsd_interface": 24.06751856928534
+  },
+  {
+   "rank": 321,
+   "nn_score": 0.009806304716646393,
+   "binder_vertex": 4871,
+   "target_center": 122,
+   "rmsd_all_ca": 32.04481282724264,
+   "rmsd_interface": 30.279699550967408
+  },
+  {
+   "rank": 325,
+   "nn_score": 0.009695626127297022,
+   "binder_vertex": 14542,
+   "target_center": 567,
+   "rmsd_all_ca": 28.811874623263197,
+   "rmsd_interface": 23.63229818069524
+  },
+  {
+   "rank": 329,
+   "nn_score": 0.009333997992256102,
+   "binder_vertex": 15092,
+   "target_center": 347,
+   "rmsd_all_ca": 48.098471544944765,
+   "rmsd_interface": 48.081928892635645
+  },
+  {
+   "rank": 332,
+   "nn_score": 0.0092373278430857,
+   "binder_vertex": 983,
+   "target_center": 567,
+   "rmsd_all_ca": 32.93268278864893,
+   "rmsd_interface": 29.74887476326069
+  },
+  {
+   "rank": 334,
+   "nn_score": 0.009217459808891808,
+   "binder_vertex": 16519,
+   "target_center": 122,
+   "rmsd_all_ca": 28.550268766042894,
+   "rmsd_interface": 24.044042948508356
+  },
+  {
+   "rank": 345,
+   "nn_score": 0.0086029762988787,
+   "binder_vertex": 5163,
+   "target_center": 412,
+   "rmsd_all_ca": 24.24288208491537,
+   "rmsd_interface": 20.936609366408895
+  },
+  {
+   "rank": 354,
+   "nn_score": 0.008385850322339749,
+   "binder_vertex": 14437,
+   "target_center": 347,
+   "rmsd_all_ca": 61.18236348836047,
+   "rmsd_interface": 56.388575490149854
+  },
+  {
+   "rank": 366,
+   "nn_score": 0.00798580828327484,
+   "binder_vertex": 10341,
+   "target_center": 3,
+   "rmsd_all_ca": 15.375433351847358,
+   "rmsd_interface": 16.84910776776
+  },
+  {
+   "rank": 367,
+   "nn_score": 0.007964592601819183,
+   "binder_vertex": 13115,
+   "target_center": 318,
+   "rmsd_all_ca": 40.63210156918148,
+   "rmsd_interface": 33.14514637263348
+  },
+  {
+   "rank": 369,
+   "nn_score": 0.007910700460297994,
+   "binder_vertex": 2571,
+   "target_center": 567,
+   "rmsd_all_ca": 25.4342957682462,
+   "rmsd_interface": 21.97129235362454
+  },
+  {
+   "rank": 375,
+   "nn_score": 0.007644520938386955,
+   "binder_vertex": 2889,
+   "target_center": 122,
+   "rmsd_all_ca": 58.65683217010582,
+   "rmsd_interface": 53.33057362805142
+  },
+  {
+   "rank": 376,
+   "nn_score": 0.007547674850540211,
+   "binder_vertex": 14480,
+   "target_center": 318,
+   "rmsd_all_ca": 28.826784364917227,
+   "rmsd_interface": 26.726887180652604
+  },
+  {
+   "rank": 391,
+   "nn_score": 0.007062371792580037,
+   "binder_vertex": 3538,
+   "target_center": 48,
+   "rmsd_all_ca": 62.15272396602742,
+   "rmsd_interface": 55.12815175754837
+  },
+  {
+   "rank": 396,
+   "nn_score": 0.006718993034564943,
+   "binder_vertex": 13505,
+   "target_center": 122,
+   "rmsd_all_ca": 34.11993232230648,
+   "rmsd_interface": 34.94543538672139
+  },
+  {
+   "rank": 397,
+   "nn_score": 0.006577908651344762,
+   "binder_vertex": 5665,
+   "target_center": 475,
+   "rmsd_all_ca": 26.291332748327125,
+   "rmsd_interface": 24.3735101055609
+  },
+  {
+   "rank": 400,
+   "nn_score": 0.006544523470462817,
+   "binder_vertex": 9388,
+   "target_center": 3,
+   "rmsd_all_ca": 25.70722171261012,
+   "rmsd_interface": 23.980932918190877
+  },
+  {
+   "rank": 402,
+   "nn_score": 0.006473706412895459,
+   "binder_vertex": 3499,
+   "target_center": 122,
+   "rmsd_all_ca": 28.542227621128948,
+   "rmsd_interface": 27.848950795499587
+  },
+  {
+   "rank": 406,
+   "nn_score": 0.006387031631759136,
+   "binder_vertex": 17632,
+   "target_center": 347,
+   "rmsd_all_ca": 46.59900423925282,
+   "rmsd_interface": 40.77545615458733
+  },
+  {
+   "rank": 411,
+   "nn_score": 0.006291128116816532,
+   "binder_vertex": 464,
+   "target_center": 3,
+   "rmsd_all_ca": 22.202378433538783,
+   "rmsd_interface": 24.443230170477158
+  },
+  {
+   "rank": 416,
+   "nn_score": 0.006114023113708565,
+   "binder_vertex": 11935,
+   "target_center": 347,
+   "rmsd_all_ca": 26.194647981366952,
+   "rmsd_interface": 26.194593326243087
+  },
+  {
+   "rank": 426,
+   "nn_score": 0.005912810481645498,
+   "binder_vertex": 17486,
+   "target_center": 567,
+   "rmsd_all_ca": 37.58071810919146,
+   "rmsd_interface": 35.64789030833474
+  },
+  {
+   "rank": 437,
+   "nn_score": 0.005723999575310523,
+   "binder_vertex": 3310,
+   "target_center": 412,
+   "rmsd_all_ca": 44.891046133860435,
+   "rmsd_interface": 36.75226826245847
+  },
+  {
+   "rank": 452,
+   "nn_score": 0.00534347704577012,
+   "binder_vertex": 1253,
+   "target_center": 122,
+   "rmsd_all_ca": 28.51926512224319,
+   "rmsd_interface": 23.669078231256275
+  },
+  {
+   "rank": 456,
+   "nn_score": 0.005195417843132038,
+   "binder_vertex": 4827,
+   "target_center": 48,
+   "rmsd_all_ca": 59.67422074281542,
+   "rmsd_interface": 53.524483085431534
+  },
+  {
+   "rank": 488,
+   "nn_score": 0.0045683348847708315,
+   "binder_vertex": 464,
+   "target_center": 85,
+   "rmsd_all_ca": 29.740980055402815,
+   "rmsd_interface": 25.4042885430751
+  },
+  {
+   "rank": 498,
+   "nn_score": 0.004349451975058807,
+   "binder_vertex": 983,
+   "target_center": 318,
+   "rmsd_all_ca": 19.24654200001515,
+   "rmsd_interface": 19.33354646494415
+  },
+  {
+   "rank": 502,
+   "nn_score": 0.004258224653260501,
+   "binder_vertex": 9952,
+   "target_center": 318,
+   "rmsd_all_ca": 50.565701878705006,
+   "rmsd_interface": 52.21359106818478
+  },
+  {
+   "rank": 503,
+   "nn_score": 0.004242831275801716,
+   "binder_vertex": 14480,
+   "target_center": 122,
+   "rmsd_all_ca": 23.04931626546037,
+   "rmsd_interface": 21.023154077419274
+  },
+  {
+   "rank": 507,
+   "nn_score": 0.004159087634945403,
+   "binder_vertex": 1948,
+   "target_center": 122,
+   "rmsd_all_ca": 34.86552369490884,
+   "rmsd_interface": 30.35310598553366
+  },
+  {
+   "rank": 528,
+   "nn_score": 0.0036726820045093994,
+   "binder_vertex": 11930,
+   "target_center": 347,
+   "rmsd_all_ca": 55.75539677650662,
+   "rmsd_interface": 54.943703929519366
+  },
+  {
+   "rank": 531,
+   "nn_score": 0.003638675243639129,
+   "binder_vertex": 1479,
+   "target_center": 567,
+   "rmsd_all_ca": 23.160590211288216,
+   "rmsd_interface": 20.227592595911553
+  },
+  {
+   "rank": 534,
+   "nn_score": 0.0035815092680365167,
+   "binder_vertex": 6857,
+   "target_center": 318,
+   "rmsd_all_ca": 31.107837250071604,
+   "rmsd_interface": 30.154172176206785
+  },
+  {
+   "rank": 547,
+   "nn_score": 0.0033034887280694683,
+   "binder_vertex": 7995,
+   "target_center": 567,
+   "rmsd_all_ca": 34.455405876703324,
+   "rmsd_interface": 30.548592577819253
+  },
+  {
+   "rank": 550,
+   "nn_score": 0.003290231490105986,
+   "binder_vertex": 16669,
+   "target_center": 122,
+   "rmsd_all_ca": 21.22131220824137,
+   "rmsd_interface": 20.196747618478522
+  },
+  {
+   "rank": 553,
+   "nn_score": 0.003227790422505333,
+   "binder_vertex": 5020,
+   "target_center": 412,
+   "rmsd_all_ca": 39.06096202229909,
+   "rmsd_interface": 35.34990831589952
+  },
+  {
+   "rank": 561,
+   "nn_score": 0.0031101007398360164,
+   "binder_vertex": 983,
+   "target_center": 122,
+   "rmsd_all_ca": 28.430097523014947,
+   "rmsd_interface": 20.693711123660794
+  },
+  {
+   "rank": 576,
+   "nn_score": 0.0029114429781387854,
+   "binder_vertex": 11142,
+   "target_center": 318,
+   "rmsd_all_ca": 34.13908088122664,
+   "rmsd_interface": 32.753115423108554
+  },
+  {
+   "rank": 577,
+   "nn_score": 0.002888695018393854,
+   "binder_vertex": 11142,
+   "target_center": 567,
+   "rmsd_all_ca": 33.00153042920851,
+   "rmsd_interface": 29.702480104713754
+  },
+  {
+   "rank": 578,
+   "nn_score": 0.002884964800885699,
+   "binder_vertex": 10036,
+   "target_center": 122,
+   "rmsd_all_ca": 34.259728066744316,
+   "rmsd_interface": 35.12597100487463
+  },
+  {
+   "rank": 581,
+   "nn_score": 0.0027799995844508233,
+   "binder_vertex": 8454,
+   "target_center": 583,
+   "rmsd_all_ca": 44.98580677520531,
+   "rmsd_interface": 42.67124056424221
+  },
+  {
+   "rank": 589,
+   "nn_score": 0.0026791058127202663,
+   "binder_vertex": 6984,
+   "target_center": 412,
+   "rmsd_all_ca": 42.43645107280976,
+   "rmsd_interface": 47.0604011929823
+  },
+  {
+   "rank": 601,
+   "nn_score": 0.002484633804769309,
+   "binder_vertex": 7044,
+   "target_center": 567,
+   "rmsd_all_ca": 33.40951428742769,
+   "rmsd_interface": 29.62875111433021
+  },
+  {
+   "rank": 604,
+   "nn_score": 0.0024215887457054814,
+   "binder_vertex": 15365,
+   "target_center": 347,
+   "rmsd_all_ca": 46.89582225908118,
+   "rmsd_interface": 44.034193995653865
+  },
+  {
+   "rank": 611,
+   "nn_score": 0.0023347054937637056,
+   "binder_vertex": 13040,
+   "target_center": 122,
+   "rmsd_all_ca": 30.80102904285898,
+   "rmsd_interface": 25.56046983062089
+  },
+  {
+   "rank": 621,
+   "nn_score": 0.002203447424280795,
+   "binder_vertex": 8773,
+   "target_center": 567,
+   "rmsd_all_ca": 40.640197951330926,
+   "rmsd_interface": 36.06951572889704
+  },
+  {
+   "rank": 626,
+   "nn_score": 0.0021440348959201154,
+   "binder_vertex": 11218,
+   "target_center": 3,
+   "rmsd_all_ca": 43.12839580350631,
+   "rmsd_interface": 46.04078280764815
+  },
+  {
+   "rank": 632,
+   "nn_score": 0.0020720433413050515,
+   "binder_vertex": 6459,
+   "target_center": 347,
+   "rmsd_all_ca": 32.849868690193006,
+   "rmsd_interface": 30.984475904764032
+  },
+  {
+   "rank": 635,
+   "nn_score": 0.002012759683693846,
+   "binder_vertex": 16630,
+   "target_center": 48,
+   "rmsd_all_ca": 25.554040424009028,
+   "rmsd_interface": 20.764129162581863
+  },
+  {
+   "rank": 671,
+   "nn_score": 0.0016232147960825783,
+   "binder_vertex": 5376,
+   "target_center": 583,
+   "rmsd_all_ca": 25.7611899211436,
+   "rmsd_interface": 26.94767913138384
+  },
+  {
+   "rank": 673,
+   "nn_score": 0.0015923350329691023,
+   "binder_vertex": 12690,
+   "target_center": 567,
+   "rmsd_all_ca": 51.049247399072755,
+   "rmsd_interface": 44.82074369719674
+  },
+  {
+   "rank": 681,
+   "nn_score": 0.0015098884678361464,
+   "binder_vertex": 1948,
+   "target_center": 567,
+   "rmsd_all_ca": 32.528278334284224,
+   "rmsd_interface": 27.862920860425177
+  },
+  {
+   "rank": 683,
+   "nn_score": 0.0014915949603945566,
+   "binder_vertex": 17139,
+   "target_center": 48,
+   "rmsd_all_ca": 54.054285532953294,
+   "rmsd_interface": 51.52381989801667
+  },
+  {
+   "rank": 700,
+   "nn_score": 0.0012865555106155873,
+   "binder_vertex": 3391,
+   "target_center": 412,
+   "rmsd_all_ca": 37.59302770918407,
+   "rmsd_interface": 34.382222411385825
+  },
+  {
+   "rank": 719,
+   "nn_score": 0.0011656958955371774,
+   "binder_vertex": 1000,
+   "target_center": 567,
+   "rmsd_all_ca": 28.31970199458037,
+   "rmsd_interface": 27.78508665090545
+  },
+  {
+   "rank": 741,
+   "nn_score": 0.001043860731605802,
+   "binder_vertex": 1479,
+   "target_center": 122,
+   "rmsd_all_ca": 28.133281729362785,
+   "rmsd_interface": 23.190440688834514
+  },
+  {
+   "rank": 744,
+   "nn_score": 0.001035802583841732,
+   "binder_vertex": 11211,
+   "target_center": 412,
+   "rmsd_all_ca": 39.300542348462244,
+   "rmsd_interface": 37.93474121553226
+  },
+  {
+   "rank": 750,
+   "nn_score": 0.000989028773548895,
+   "binder_vertex": 8712,
+   "target_center": 475,
+   "rmsd_all_ca": 46.14052290089426,
+   "rmsd_interface": 43.19192407917721
+  },
+  {
+   "rank": 755,
+   "nn_score": 0.0009646795544710065,
+   "binder_vertex": 1302,
+   "target_center": 412,
+   "rmsd_all_ca": 29.02213597169986,
+   "rmsd_interface": 23.398485517384884
+  },
+  {
+   "rank": 776,
+   "nn_score": 0.00088472161109225,
+   "binder_vertex": 14480,
+   "target_center": 567,
+   "rmsd_all_ca": 23.38995402288459,
+   "rmsd_interface": 22.94216459187419
+  },
+  {
+   "rank": 777,
+   "nn_score": 0.0008822169130441326,
+   "binder_vertex": 5257,
+   "target_center": 318,
+   "rmsd_all_ca": 24.143311851107903,
+   "rmsd_interface": 22.813478497123963
+  },
+  {
+   "rank": 780,
+   "nn_score": 0.0008702797384482937,
+   "binder_vertex": 5769,
+   "target_center": 48,
+   "rmsd_all_ca": 24.143311851107903,
+   "rmsd_interface": 22.813478497123963
+  },
+  {
+   "rank": 782,
+   "nn_score": 0.0008572460994207597,
+   "binder_vertex": 17575,
+   "target_center": 567,
+   "rmsd_all_ca": 32.743781147990745,
+   "rmsd_interface": 25.488784906800223
+  },
+  {
+   "rank": 789,
+   "nn_score": 0.0008208187594858869,
+   "binder_vertex": 7349,
+   "target_center": 318,
+   "rmsd_all_ca": 22.24811436208485,
+   "rmsd_interface": 22.65369438480406
+  },
+  {
+   "rank": 796,
+   "nn_score": 0.0007938204211947764,
+   "binder_vertex": 2061,
+   "target_center": 567,
+   "rmsd_all_ca": 26.523393684825653,
+   "rmsd_interface": 17.849827797669914
+  },
+  {
+   "rank": 801,
+   "nn_score": 0.0007704818819916541,
+   "binder_vertex": 16669,
+   "target_center": 318,
+   "rmsd_all_ca": 30.965378713978183,
+   "rmsd_interface": 28.284134867715025
+  },
+  {
+   "rank": 810,
+   "nn_score": 0.0007062301411845347,
+   "binder_vertex": 4206,
+   "target_center": 122,
+   "rmsd_all_ca": 27.317222040903115,
+   "rmsd_interface": 20.923742215222852
+  },
+  {
+   "rank": 815,
+   "nn_score": 0.0006506848026593477,
+   "binder_vertex": 7044,
+   "target_center": 122,
+   "rmsd_all_ca": 33.23725144195994,
+   "rmsd_interface": 35.6243094080039
+  },
+  {
+   "rank": 818,
+   "nn_score": 0.0006274961936062559,
+   "binder_vertex": 9637,
+   "target_center": 122,
+   "rmsd_all_ca": 49.473538891933906,
+   "rmsd_interface": 45.15589787461669
+  },
+  {
+   "rank": 830,
+   "nn_score": 0.0005555447909825364,
+   "binder_vertex": 7872,
+   "target_center": 122,
+   "rmsd_all_ca": 32.34058516624416,
+   "rmsd_interface": 24.844292726555203
+  },
+  {
+   "rank": 831,
+   "nn_score": 0.0005473743386000245,
+   "binder_vertex": 8773,
+   "target_center": 122,
+   "rmsd_all_ca": 35.67390596073247,
+   "rmsd_interface": 37.394866403908935
+  },
+  {
+   "rank": 836,
+   "nn_score": 0.0005202025741147901,
+   "binder_vertex": 12738,
+   "target_center": 347,
+   "rmsd_all_ca": 24.34879055644728,
+   "rmsd_interface": 26.20311630721458
+  },
+  {
+   "rank": 838,
+   "nn_score": 0.0005163236617802548,
+   "binder_vertex": 14095,
+   "target_center": 583,
+   "rmsd_all_ca": 23.44685963060796,
+   "rmsd_interface": 24.50947006201562
+  },
+  {
+   "rank": 845,
+   "nn_score": 0.000452861289780911,
+   "binder_vertex": 13502,
+   "target_center": 583,
+   "rmsd_all_ca": 45.788368131238435,
+   "rmsd_interface": 38.66406652971687
+  },
+  {
+   "rank": 850,
+   "nn_score": 0.00041759903226869905,
+   "binder_vertex": 6461,
+   "target_center": 48,
+   "rmsd_all_ca": 24.595222417647165,
+   "rmsd_interface": 19.702645994686474
+  },
+  {
+   "rank": 858,
+   "nn_score": 0.00039453559683243206,
+   "binder_vertex": 17502,
+   "target_center": 475,
+   "rmsd_all_ca": 46.59716333363073,
+   "rmsd_interface": 37.374226126735934
+  },
+  {
+   "rank": 867,
+   "nn_score": 0.00034636840639259666,
+   "binder_vertex": 5585,
+   "target_center": 318,
+   "rmsd_all_ca": 49.798369461041936,
+   "rmsd_interface": 43.4298830600492
+  },
+  {
+   "rank": 882,
+   "nn_score": 0.0002824059999654848,
+   "binder_vertex": 14917,
+   "target_center": 85,
+   "rmsd_all_ca": 47.397017927461164,
+   "rmsd_interface": 38.533665903928714
+  },
+  {
+   "rank": 887,
+   "nn_score": 0.000260575378751457,
+   "binder_vertex": 16114,
+   "target_center": 48,
+   "rmsd_all_ca": 31.312521662159476,
+   "rmsd_interface": 24.118689139542187
+  },
+  {
+   "rank": 896,
+   "nn_score": 0.00022585525490744648,
+   "binder_vertex": 551,
+   "target_center": 347,
+   "rmsd_all_ca": 43.24326268424555,
+   "rmsd_interface": 41.3511048541789
+  },
+  {
+   "rank": 908,
+   "nn_score": 0.00020540378698131223,
+   "binder_vertex": 9600,
+   "target_center": 318,
+   "rmsd_all_ca": 21.822519546796023,
+   "rmsd_interface": 20.222640047966873
+  },
+  {
+   "rank": 911,
+   "nn_score": 0.0001845749111237957,
+   "binder_vertex": 8460,
+   "target_center": 567,
+   "rmsd_all_ca": 29.94404397079159,
+   "rmsd_interface": 22.581485172551
+  },
+  {
+   "rank": 914,
+   "nn_score": 0.00017219899254005083,
+   "binder_vertex": 13085,
+   "target_center": 347,
+   "rmsd_all_ca": 32.866179532238526,
+   "rmsd_interface": 31.866135433921002
+  },
+  {
+   "rank": 918,
+   "nn_score": 0.00016537529804068674,
+   "binder_vertex": 9637,
+   "target_center": 347,
+   "rmsd_all_ca": 29.036346573972892,
+   "rmsd_interface": 31.92197176271596
+  },
+  {
+   "rank": 921,
+   "nn_score": 0.00014692890880227993,
+   "binder_vertex": 8992,
+   "target_center": 583,
+   "rmsd_all_ca": 32.18143119411033,
+   "rmsd_interface": 27.559323665371682
+  },
+  {
+   "rank": 936,
+   "nn_score": 0.00011179908531477259,
+   "binder_vertex": 16353,
+   "target_center": 347,
+   "rmsd_all_ca": 33.74771943113715,
+   "rmsd_interface": 32.53195548153261
+  },
+  {
+   "rank": 938,
+   "nn_score": 0.00010064057711407468,
+   "binder_vertex": 1915,
+   "target_center": 347,
+   "rmsd_all_ca": 51.93326545581205,
+   "rmsd_interface": 49.782215314271696
+  },
+  {
+   "rank": 941,
+   "nn_score": 9.793609712930432e-05,
+   "binder_vertex": 13505,
+   "target_center": 567,
+   "rmsd_all_ca": 17.94850460855484,
+   "rmsd_interface": 16.986593683349334
+  },
+  {
+   "rank": 943,
+   "nn_score": 9.77695878604421e-05,
+   "binder_vertex": 9051,
+   "target_center": 318,
+   "rmsd_all_ca": 48.13908328667547,
+   "rmsd_interface": 42.88584517559109
+  },
+  {
+   "rank": 949,
+   "nn_score": 8.861863372696222e-05,
+   "binder_vertex": 17276,
+   "target_center": 475,
+   "rmsd_all_ca": 31.906931484664778,
+   "rmsd_interface": 24.37379816158159
+  },
+  {
+   "rank": 950,
+   "nn_score": 8.360450722903266e-05,
+   "binder_vertex": 4206,
+   "target_center": 567,
+   "rmsd_all_ca": 30.741663167885026,
+   "rmsd_interface": 21.635452058772206
+  },
+  {
+   "rank": 955,
+   "nn_score": 6.461392646424557e-05,
+   "binder_vertex": 4356,
+   "target_center": 3,
+   "rmsd_all_ca": 13.92599096532662,
+   "rmsd_interface": 16.129057470688835
+  },
+  {
+   "rank": 957,
+   "nn_score": 6.411407180387813e-05,
+   "binder_vertex": 13680,
+   "target_center": 122,
+   "rmsd_all_ca": 23.346263985136503,
+   "rmsd_interface": 27.077976745546575
+  },
+  {
+   "rank": 959,
+   "nn_score": 6.098085461684564e-05,
+   "binder_vertex": 6954,
+   "target_center": 122,
+   "rmsd_all_ca": 28.8846782296559,
+   "rmsd_interface": 25.57323574511138
+  },
+  {
+   "rank": 961,
+   "nn_score": 5.59267814903131e-05,
+   "binder_vertex": 8186,
+   "target_center": 475,
+   "rmsd_all_ca": 38.02398127065924,
+   "rmsd_interface": 39.720725645844205
+  },
+  {
+   "rank": 970,
+   "nn_score": 4.700144450581411e-05,
+   "binder_vertex": 16669,
+   "target_center": 567,
+   "rmsd_all_ca": 20.050767100937247,
+   "rmsd_interface": 15.73119694473217
+  },
+  {
+   "rank": 971,
+   "nn_score": 4.636083209656511e-05,
+   "binder_vertex": 13680,
+   "target_center": 567,
+   "rmsd_all_ca": 33.87552226702691,
+   "rmsd_interface": 25.540241705848718
+  },
+  {
+   "rank": 973,
+   "nn_score": 4.101873830784352e-05,
+   "binder_vertex": 6857,
+   "target_center": 567,
+   "rmsd_all_ca": 17.482125175744592,
+   "rmsd_interface": 15.637477460702824
+  },
+  {
+   "rank": 974,
+   "nn_score": 3.4153219102854095e-05,
+   "binder_vertex": 16934,
+   "target_center": 475,
+   "rmsd_all_ca": 25.631744230530046,
+   "rmsd_interface": 22.795002881152797
+  },
+  {
+   "rank": 979,
+   "nn_score": 2.9198240194419422e-05,
+   "binder_vertex": 4276,
+   "target_center": 567,
+   "rmsd_all_ca": 28.250643678129034,
+   "rmsd_interface": 26.793933818775265
+  },
+  {
+   "rank": 981,
+   "nn_score": 2.610341950402116e-05,
+   "binder_vertex": 16780,
+   "target_center": 347,
+   "rmsd_all_ca": 52.92521408568043,
+   "rmsd_interface": 42.83152965963914
+  },
+  {
+   "rank": 993,
+   "nn_score": 9.340440961180221e-06,
+   "binder_vertex": 17093,
+   "target_center": 475,
+   "rmsd_all_ca": 42.429225857960546,
+   "rmsd_interface": 34.663480835509425
+  },
+  {
+   "rank": 995,
+   "nn_score": 5.863299915649136e-06,
+   "binder_vertex": 8773,
+   "target_center": 48,
+   "rmsd_all_ca": 50.109433009690484,
+   "rmsd_interface": 43.62508724398672
+  },
+  {
+   "rank": 998,
+   "nn_score": 2.0807887602273626e-06,
+   "binder_vertex": 13998,
+   "target_center": 347,
+   "rmsd_all_ca": 65.93156926165426,
+   "rmsd_interface": 60.965240185608316
+  }
+ ],
+ "best_by_rmsd": {
+  "rank": 251,
+  "nn_score": 0.015057370454310598,
+  "binder_vertex": 13597,
+  "target_center": 475,
+  "rmsd_all_ca": 18.548244651781825,
+  "rmsd_interface": 14.236208418681489
+ },
+ "best_rank": {
+  "rank": 5,
+  "nn_score": 0.4068111187135836,
+  "binder_vertex": 15727,
+  "target_center": 583,
+  "rmsd_all_ca": 34.3683264264477,
+  "rmsd_interface": 30.115382788547073
+ },
+ "verdict": "NO pose reproduces the crystal binding mode (best interface RMSD >= 5 A). Phase 4 ranks shape-complementary placements, but on this known complex it did not find the real one.",
+ "found": true
+}

@@ -1,0 +1,34 @@
+target: 539 vertices, patches of 67-100 points
+binders: 9
+target centres: [39]
+target PDB: 113 heavy atoms (contacts/clashes will be counted)
+aligning 100 candidate patches ...
+  aligned 100/100
+wrote ../phase4_out_1YCR_chainpair (100 ranked)
+
+rank binder                  score  desc_dist  icp_fit  contacts clashes
+   1 MDM2Q00987_A            0.998      1.165    0.820        76       4
+   2 MDM2Q00987_A            0.998      1.605    0.830        80       4
+   3 MDM2Q00987_A            0.998      1.570    0.830        80       4
+   4 MDM2Q00987_A            0.998      1.878    0.800        79       4
+   5 MDM2Q00987_A            0.998      1.820    0.770        80       4
+   6 MDM2Q00987_A            0.997      1.848    0.828        79       5
+   7 MDM2Q00987_A            0.997      1.523    0.800        76       2
+   8 MDM2Q00987_A            0.997      1.976    0.722        83       5
+   9 MDM2Q00987_A            0.996      1.714    0.791        72       5
+  10 MDM2Q00987_A            0.995      1.729    0.700        81       4
+  11 MDM2Q00987_A            0.995      1.724    0.640        78       7
+  12 MDM2Q00987_A            0.994      1.492    0.620        82       5
+  13 MDM2Q00987_A            0.994      1.549    0.720        75       1
+  14 MDM2Q00987_A            0.993      1.664    0.610        78       8
+  15 MDM2Q00987_A            0.992      1.101    0.580        75       7
+
+best score per binder:
+  MDM2Q00987_A            0.998
+  MDM4O15151_A            0.951
+  TAF9Q16594_A            0.406
+  S100BP04271_A           0.332
+  TFB1P32776_A            0.227
+  S100A4P26447_A          0.007
+  MUL1Q969V5_A            0.005
+  HMGB1P09429_A           0.003

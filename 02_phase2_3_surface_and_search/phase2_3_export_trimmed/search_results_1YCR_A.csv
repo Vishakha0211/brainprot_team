@@ -1,0 +1,10 @@
+rank,scaffold_id,source_pdb,distance,target_vertex,scaffold_vertex,target_x,target_y,target_z,scaffold_x,scaffold_y,scaffold_z
+1,MDM2Q00987,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MDM2_Q00987.pdb,0.8721004128456116,217,1510,-6.34487,2.32638,-0.505625,2.49513,8.05875,-13.6637
+2,S100BP04271,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\S100B_P04271.pdb,1.0581035614013672,475,1178,-1.07994,2.12244,-1.15188,6.24512,0.667,8.043
+3,MDM4O15151,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MDM4_O15151.pdb,1.1035139560699463,128,1755,-0.871375,0.39925,-4.98825,-10.6707,6.20437,5.4225
+4,MUL1Q969V5,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\MUL1_Q969V5.pdb,1.1505680084228516,85,7333,4.96825,1.51975,4.5675,-7.52262,-4.7425,2.5095
+5,RPA70P27694,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\RPA70_P27694.pdb,1.198601484298706,342,2572,-2.52525,-8.51987,1.60662,10.1534,4.29012,-22.2029
+6,TFB1P32776,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\TFB1_P32776.pdb,1.2478864192962646,242,2430,-4.08325,2.12112,1.95387,-30.8465,14.5705,21.1486
+7,HMGB1P09429,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\HMGB1_P09429.pdb,1.258843183517456,347,532,-2.28163,-3.54825,6.10988,15.9931,-8.77238,-30.2211
+8,S100A4P26447,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\S100A4_P26447.pdb,1.2648621797561646,237,145,0.596875,2.37838,-0.555125,-8.2875,0.91125,-4.361
+9,TAF9Q16594,C:\Users\visha\OneDrive\Desktop\bio\source_pdbs_trimmed\TAF9_Q16594.pdb,1.307438850402832,51,2042,-5.565,-4.598,-0.60275,-15.1059,11.8781,1.19

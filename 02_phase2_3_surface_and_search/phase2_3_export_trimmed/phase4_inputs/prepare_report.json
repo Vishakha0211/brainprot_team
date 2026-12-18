@@ -1,0 +1,114 @@
+{
+ "export_dir": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed",
+ "target": {
+  "structure_id": "1YCR_A",
+  "n_vertices": 592,
+  "descriptor_shape": [
+   592,
+   80
+  ],
+  "ply": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\data_preparation\\01-benchmark_surfaces\\1YCR_A.ply",
+  "pdb": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\data_preparation\\01-benchmark_pdbs\\1YCR_A.pdb",
+  "desc_flipped": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\data_preparation\\descriptors\\1YCR_A\\p1_desc_flipped.npy",
+  "desc_straight": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\data_preparation\\descriptors\\1YCR_A\\p1_desc_straight.npy",
+  "indices": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\phase4_inputs\\patch_indices\\1YCR_A_list_indices.npy"
+ },
+ "binders": [
+  {
+   "binder_id": "HMGB1P09429_A",
+   "n_vertices": 2473,
+   "descriptor_shape": [
+    2473,
+    80
+   ]
+  },
+  {
+   "binder_id": "MDM2Q00987_A",
+   "n_vertices": 2192,
+   "descriptor_shape": [
+    2192,
+    80
+   ]
+  },
+  {
+   "binder_id": "MDM4O15151_A",
+   "n_vertices": 2084,
+   "descriptor_shape": [
+    2084,
+    80
+   ]
+  },
+  {
+   "binder_id": "MUL1Q969V5_A",
+   "n_vertices": 7396,
+   "descriptor_shape": [
+    7396,
+    80
+   ]
+  },
+  {
+   "binder_id": "RPA70P27694_A",
+   "n_vertices": 4259,
+   "descriptor_shape": [
+    4259,
+    80
+   ]
+  },
+  {
+   "binder_id": "S100A4P26447_A",
+   "n_vertices": 1430,
+   "descriptor_shape": [
+    1430,
+    80
+   ]
+  },
+  {
+   "binder_id": "S100BP04271_A",
+   "n_vertices": 2296,
+   "descriptor_shape": [
+    2296,
+    80
+   ]
+  },
+  {
+   "binder_id": "TAF9Q16594_A",
+   "n_vertices": 3320,
+   "descriptor_shape": [
+    3320,
+    80
+   ]
+  },
+  {
+   "binder_id": "TFB1P32776_A",
+   "n_vertices": 2685,
+   "descriptor_shape": [
+    2685,
+    80
+   ]
+  }
+ ],
+ "alignment_patches": {
+  "radius": 9.0,
+  "max_vertices": 100,
+  "source": "recomputed from the .ply meshes with MaSIF's algorithm (Docker not available to re-run MaSIF itself)"
+ },
+ "centers": {
+  "mode": "shortlist",
+  "how": "the 10 best distinct target vertices of Phase 3's shortlist_patches.csv",
+  "vertices": [
+   217,
+   462,
+   251,
+   321,
+   19,
+   39,
+   265,
+   501,
+   165,
+   112
+  ]
+ },
+ "iface_note": "the target .ply carries iface = 0 everywhere, so MaSIF's own centre rule (highest mean interface score) cannot be used",
+ "manifest": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\phase4_inputs\\binders.csv",
+ "centers_file": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_trimmed\\phase4_inputs\\target_centers.txt"
+}

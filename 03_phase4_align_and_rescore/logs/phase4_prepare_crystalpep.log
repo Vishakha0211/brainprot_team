@@ -1,0 +1,50 @@
+PHASE 4 INPUT PREPARATION
+======================================================================
+export folder : C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep
+work folder   : C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\phase4_inputs
+target        : 1YCRB_B
+alignment patches: 9.0 A, at most 100 points (MaSIF second-stage setting)
+
+REBUILDING PATCH INDEX LISTS
+----------------------------------------------------------------------
+  1YCRB_B.ply: 539 vertices, 1088 faces -> 9.0 A / 100-point patches
+    patch sizes: min 67, median 100, max 100
+  HMGB1P09429_A.ply: 2473 vertices, 4942 faces -> 9.0 A / 100-point patches
+    512/2473 vertices    1024/2473 vertices    1536/2473 vertices    2048/2473 vertices    2473/2473 vertices                                            patch sizes: min 50, median 100, max 100
+  MDM2Q00987_A.ply: 2192 vertices, 4380 faces -> 9.0 A / 100-point patches
+    512/2192 vertices    1024/2192 vertices    1536/2192 vertices    2048/2192 vertices    2192/2192 vertices                                            patch sizes: min 55, median 100, max 100
+  MDM4O15151_A.ply: 2084 vertices, 4166 faces -> 9.0 A / 100-point patches
+    512/2084 vertices    1024/2084 vertices    1536/2084 vertices    2048/2084 vertices    2084/2084 vertices                                            patch sizes: min 51, median 100, max 100
+  MUL1Q969V5_A.ply: 7396 vertices, 14788 faces -> 9.0 A / 100-point patches
+    512/7396 vertices    1024/7396 vertices    1536/7396 vertices    2048/7396 vertices    2560/7396 vertices    3072/7396 vertices    3584/7396 vertices    4096/7396 vertices    4608/7396 vertices    5120/7396 vertices    5632/7396 vertices    6144/7396 vertices    6656/7396 vertices    7168/7396 vertices    7396/7396 vertices                                            patch sizes: min 47, median 100, max 100
+  RPA70P27694_A.ply: 4259 vertices, 8514 faces -> 9.0 A / 100-point patches
+    512/4259 vertices    1024/4259 vertices    1536/4259 vertices    2048/4259 vertices    2560/4259 vertices    3072/4259 vertices    3584/4259 vertices    4096/4259 vertices    4259/4259 vertices                                            patch sizes: min 52, median 100, max 100
+  S100A4P26447_A.ply: 1430 vertices, 2856 faces -> 9.0 A / 100-point patches
+    patch sizes: min 56, median 100, max 100
+  S100BP04271_A.ply: 2296 vertices, 4588 faces -> 9.0 A / 100-point patches
+    512/2296 vertices    1024/2296 vertices    1536/2296 vertices    2048/2296 vertices    2296/2296 vertices                                            patch sizes: min 55, median 100, max 100
+  TAF9Q16594_A.ply: 3320 vertices, 6636 faces -> 9.0 A / 100-point patches
+    512/3320 vertices    1024/3320 vertices    1536/3320 vertices    2048/3320 vertices    2560/3320 vertices    3072/3320 vertices    3320/3320 vertices                                            patch sizes: min 55, median 100, max 100
+  TFB1P32776_A.ply: 2685 vertices, 5374 faces -> 9.0 A / 100-point patches
+    512/2685 vertices    1024/2685 vertices    1536/2685 vertices    2048/2685 vertices    2560/2685 vertices    2685/2685 vertices                                            patch sizes: min 66, median 100, max 100
+
+TARGET PATCH CENTRES
+----------------------------------------------------------------------
+note: the target .ply carries iface = 0 everywhere, so MaSIF's own centre rule (highest mean interface score) cannot be used
+chose the 10 best distinct target vertices of Phase 3's shortlist_patches.csv
+centres: 233, 109, 410, 419, 368, 263, 225, 1, 37, 437
+
+READY
+======================================================================
+binders    : 9  (C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\phase4_inputs\binders.csv)
+centres    : 10  (C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\phase4_inputs\target_centers.txt)
+
+next:
+  python phase4_align_rescore.py \
+    --target-ply   C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\data_preparation\01-benchmark_surfaces\1YCRB_B.ply \
+    --target-desc  C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\data_preparation\descriptors\1YCRB_B\p1_desc_flipped.npy \
+    --target-indices C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\phase4_inputs\patch_indices\1YCRB_B_list_indices.npy \
+    --target-pdb   C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\data_preparation\01-benchmark_pdbs\1YCRB_B.pdb \
+    --manifest     C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\phase4_inputs\binders.csv \
+    --centers-file C:\Users\visha\OneDrive\Desktop\bio\phase2_3_export_crystalpep\phase4_inputs\target_centers.txt \
+    --score-weights score_nn_weights.npz --out phase4_out

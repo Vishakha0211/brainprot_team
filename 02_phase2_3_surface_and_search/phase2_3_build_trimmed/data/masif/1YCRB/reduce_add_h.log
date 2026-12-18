@@ -1,0 +1,25 @@
+reduce: version 3.23 05/21/2013, Copyright 1997-2013, J. Michael Word
+Processing file: "data_preparation/reduce_trimmed.pdb"
+Database of HETATM connections: "data_preparation/reduce_het_dict_SEP.txt"
+VDW dot density = 16/A^2
+Orientation penalty scale = 1 (100%)
+Eliminate contacts within 3 bonds.
+Ignore atoms with |occupancy| <= 0.01 during adjustments.
+Waters ignored if B-Factor >= 40 or |occupancy| < 0.66
+Aromatic rings in amino acids accept hydrogen bonds.
+Building His ring NH Hydrogens.
+Building or keeping OH & SH Hydrogens.
+Rotating NH3 Hydrogens.
+Processing Met methyls.
+ Singles(size 3): B  18 THR OG1 : B  20 SER OG  : B  24 LYS NZ  
+ orientation 1: B  18 THR OG1 :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: B  20 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: B  24 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+Found 0 hydrogens (0 hets)
+Standardized 0 hydrogens (0 hets)
+Added 105 hydrogens (0 hets)
+Removed 0 hydrogens (0 hets)
+Adjusted 2 group(s)
+If you publish work which uses reduce, please cite:
+Word, et. al. (1999) J. Mol. Biol. 285, 1735-1747.
+For more information see http://kinemage.biochem.duke.edu

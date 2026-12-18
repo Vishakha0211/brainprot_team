@@ -1,0 +1,27 @@
+# Phase 4 (alignment and rescoring) — host Python only, no Docker, no TensorFlow.
+# Verified against the working environment at C:\Users\visha\.venvs\phase4 (Python 3.13.9).
+#
+# The environment already exists at C:\Users\visha\.venvs\phase4 -- you only need the
+# commands below if you are rebuilding it. Note that bare `python` on this machine is
+# either absent from the PATH or a system Python 3.10 without these packages, so use the
+# `py` launcher (or a full interpreter path) to create the venv:
+#
+#   py -3.13 -m venv .venv
+#   & ".venv\Scripts\python.exe" -m pip install -r requirements-phase4.txt
+#
+# To use it:  & ".venv\Scripts\python.exe" <script>.py
+# or activate: & ".venv\Scripts\Activate.ps1"
+
+numpy==2.3.5
+scipy==1.18.1
+open3d==0.20.0
+
+# For visualise_results.py only (the figures in ./figures). The alignment and
+# scoring stage itself does not need it.
+matplotlib==3.11.2
+
+# TensorFlow is NOT needed to run Phase 4. It is required only to re-run
+# phase4/convert_score_weights.py, the one-off that produced score_nn_weights.npz.
+# That file is already converted and shipped, so leave TensorFlow uninstalled
+# unless you are regenerating the weights.
+# tensorflow

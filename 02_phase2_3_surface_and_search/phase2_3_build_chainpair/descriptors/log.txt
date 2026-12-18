@@ -1,0 +1,5 @@
+1YCR_B_A: max label: 0.6485413905759161 
+1YCR_B_A: ROC AUC: 0.995200; num pos: 25; mean_pos: 1.6716361045837402 ; mean_neg: 4.4332804679870605 
+1YCR_B_A: Pos_neg ROC AUC: 1.000000; num pos: 25; mean_pos: 1.6716361045837402 ; mean_neg: 4.312322616577148 
+Global ROC AUC: 0.995200; num pos: 25
+Global ROC AUC: 1.000000; num pos: 25

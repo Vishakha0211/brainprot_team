@@ -1,0 +1,49 @@
+reduce: version 3.23 05/21/2013, Copyright 1997-2013, J. Michael Word
+Processing file: "data_preparation/reduce_trimmed.pdb"
+Database of HETATM connections: "data_preparation/reduce_het_dict_SEP.txt"
+VDW dot density = 16/A^2
+Orientation penalty scale = 1 (100%)
+Eliminate contacts within 3 bonds.
+Ignore atoms with |occupancy| <= 0.01 during adjustments.
+Waters ignored if B-Factor >= 40 or |occupancy| < 0.66
+Aromatic rings in amino acids accept hydrogen bonds.
+Building His ring NH Hydrogens.
+Building or keeping OH & SH Hydrogens.
+Rotating NH3 Hydrogens.
+Processing Met methyls.
+ Singles(size 14): A   3 CYS SG  : A   7 LYS NZ  : A  12 MET CE  : A  14 SER OG  
+  : A  15 THR OG1 : A  20 SER OG  : A  22 LYS NZ  : A  26 LYS NZ  : A  28 LYS NZ  
+  : A  31 LYS NZ  : A  32 SER OG  : A  35 LYS NZ  : A  39 THR OG1 : A  44 SER OG  
+ Set 1 (size 2): A  19 TYR OH  : A  18 LYS NZ  
+ orientation 1: A   3 CYS SG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A   7 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  12 MET CE  :methyl  180: bump=0.000, HB=0.000, total=0.000
+ orientation 4: A  14 SER OG  :   rot  -76: bump=0.000, HB=1.102, total=1.102
+ orientation 3: A  15 THR OG1 :   rot   85: bump=0.000, HB=1.088, total=1.088
+ orientation 2: A  20 SER OG  :   rot  107: bump=-0.073, HB=0.922, total=0.849
+ orientation 4: A  22 LYS NZ  :NH3+   -130: bump=-0.092, HB=1.289, total=1.196
+ orientation 1: A  26 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  28 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  31 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  32 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+ orientation 1: A  35 LYS NZ  :NH3+    180: bump=0.000, HB=0.000, total=0.000
+ orientation 3: A  39 THR OG1 :   rot   80: bump=0.000, HB=1.244, total=1.244
+ orientation 1: A  44 SER OG  :   rot  180: bump=0.000, HB=0.000, total=0.000
+
+ Processing set: A  19 TYR OH  [11]: A  18 LYS NZ  [4]
+ permutations: 44
+ Computing dot scores
+ Num optimizations problems to be solved for this clique: 1
+ Beginning Optimization
+ Dynamic programming succeeded to fully optimize hypergraph
+ Optimal score following low resolution optimization: 2.186
+> : 2.186       > : 2.186       > : 2.203       > : 2.203       > : 2.218       > : 2.218       > : 2.233       > : 2.233       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.247       > : 2.257       > : 2.257       > : 2.265       > : 2.265       > : 2.271       > : 2.271       > : 2.276       > : 2.276       > : 2.279       > : 2.279       > : 2.281       > : 2.281       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       > : 2.282       
+ Optimal score following high resolution, local optimization: 2.282
+Found 0 hydrogens (0 hets)
+Standardized 0 hydrogens (0 hets)
+Added 375 hydrogens (0 hets)
+Removed 0 hydrogens (0 hets)
+Adjusted 10 group(s)
+If you publish work which uses reduce, please cite:
+Word, et. al. (1999) J. Mol. Biol. 285, 1735-1747.
+For more information see http://kinemage.biochem.duke.edu

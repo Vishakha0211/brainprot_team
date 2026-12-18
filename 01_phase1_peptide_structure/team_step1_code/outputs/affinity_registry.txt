@@ -1,0 +1,55 @@
+================================================================================
+AIPDx Step 1: Experimental Affinity Registry
+================================================================================
+
+PDB ID: 1YCR
+  Peptide: ETFSDLWKLLPEN
+  Binder: MDM2
+  Peptide Chain: B
+  Binder Chain: A
+  PTM: None
+  Peptide Center of Mass: [25.42080527280284, -25.135265468496137, -7.92108850458027]
+  Experimental Affinity: 600 nM
+  Source: Kussie et al., 1996
+  Peptide Atoms: 113
+  Binder Atoms: 705
+  UniProt ID: Q00987
+  Protein Name: E3 ubiquitin-protein ligase Mdm2
+  Gene: MDM2
+  Organism: Homo sapiens
+  Sequence Length: 491 aa
+
+PDB ID: 1KL5
+  Peptide: WSHPQFEK
+  Binder: Strep-Tactin
+  Peptide Chain: E
+  Binder Chain: A
+  PTM: None
+  Peptide Center of Mass: [12.762886372479526, 5.448159078305418, 29.478181795640424]
+  Experimental Affinity: Not available
+  Source: Skerra et al.
+  Peptide Atoms: 44
+  Binder Atoms: 948
+  UniProt ID: P22629
+  Protein Name: Streptavidin
+  Organism: Streptomyces avidinii
+  Sequence Length: 183 aa
+
+PDB ID: 1YWT
+  Peptide: RLSYpSTP
+  Binder: 14-3-3
+  Peptide Chain: C
+  Binder Chain: A
+  PTM: Phosphorylated serine (SEP)
+  Peptide Center of Mass: [26.2466801071167, 40.65920013427734, 63.178860092163085]
+  Experimental Affinity: 100 nM
+  Source: Yaffe et al., 1997
+  Peptide Atoms: 50
+  Binder Atoms: 1793
+  UniProt ID: Q04917
+  Protein Name: 14-3-3 protein eta
+  Gene: YWHAH
+  Organism: Homo sapiens
+  Sequence Length: 246 aa
+
+================================================================================

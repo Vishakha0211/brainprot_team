@@ -1,0 +1,35 @@
+# Phases 1 to 3 (Pipeline.py) — the packages that run on the HOST machine.
+#
+# Everything MaSIF-related (pymesh, MSMS, APBS, pdb2pqr, reduce, the descriptor
+# network) runs INSIDE the pablogainza/masif:latest Docker image and is NOT
+# installed here. Pipeline.py bind-mounts only its output directory into that
+# container, so no local copy of the MaSIF source is needed either.
+#
+# There is no prepared environment for Phases 1-3 on this machine, because they cannot
+# run here anyway (no Docker). On a machine that CAN run them, note that bare `python`
+# is unreliable here -- use the `py` launcher or a full interpreter path:
+#
+#   py -3 -m venv .venv
+#   & ".venv\Scripts\python.exe" -m pip install -r requirements-phases1-3.txt
+#   & ".venv\Scripts\python.exe" Pipeline.py ...
+#
+# The venv at C:\Users\visha\.venvs\phase4 is for PHASE 4 ONLY. It does not have biotite,
+# the ESM SDK or python-dotenv, so do not try to run Pipeline.py with it.
+
+requests
+numpy
+biotite
+python-dotenv
+
+# ESM SDK, for the ESMFold2 call in run_esmfold2(). Imported as
+# `esm.sdk.forge` / `esm.sdk.api` / `esm.models.esmfold2`.
+esm
+
+# ALSO REQUIRED, and not installable with pip:
+#   - Docker, with the image pablogainza/masif:latest
+#   - an ESM_API_KEY, read from the environment or a .env file via load_dotenv()
+#   - internet access, for RCSB and the AlphaFold database
+#
+# Docker is not installed on this Windows machine (nor in the WSL Ubuntu),
+# so Phases 1 to 3 cannot be re-run here. phase2_3_export/ is their output,
+# produced elsewhere.

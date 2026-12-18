@@ -1,0 +1,73 @@
+================================================================================
+AIPDx Step 1**: Benchmarking with Sequence Discrepancy Documentation
+Option 2: Document discrepancy between expected and observed sequences
+================================================================================
+
+PDB ID: 1YCR
+  Expected Peptide: ETFSDLWKLLPEN
+  Observed Peptide: ETFSDLWKLLPEN
+  Binder: MDM2
+  Peptide Chain: B
+  Binder Chain: A
+  PTM: None
+  Peptide Center of Mass: [25.42080527280284, -25.135265468496137, -7.92108850458027]
+  Experimental Affinity: 600 nM
+  Source: Kussie et al., 1996
+  Notes: Chain B contains full peptide sequence
+  Peptide Atoms: 113
+  Binder Atoms: 705
+  Sequence Complete: True
+  Missing Residues: 0
+  Discrepancy Note: No discrepancy - observed matches expected sequence.
+  UniProt ID: Q00987
+  Protein Name: E3 ubiquitin-protein ligase Mdm2
+  Gene: MDM2
+  Organism: Homo sapiens
+  Sequence Length: 491 aa
+
+PDB ID: 1KL5
+  Expected Peptide: WSHPQFEK
+  Observed Peptide: SHPQF
+  Binder: Strep-Tactin
+  Peptide Chain: E
+  Binder Chain: A
+  PTM: None
+  Peptide Center of Mass: [12.762886372479526, 5.448159078305418, 29.478181795640424]
+  Experimental Affinity: Not available
+  Source: Skerra et al.
+  Notes: PDB chains E-H have partial sequences; full sequence from PDB annotation
+  Peptide Atoms: 44
+  Binder Atoms: 948
+  Sequence Complete: False
+  Missing Residues: 8
+  Missing At: pos 1 (W), pos 2 (S), pos 3 (H), pos 4 (P), pos 5 (Q)
+  Discrepancy Note: Missing 8 residues: pos 1 (W), pos 2 (S), pos 3 (H), pos 4 (P), pos 5 (Q)... and 3 more | Note: The PDB structure contains partial peptide sequence. | Full expected sequence: WSHPQFEK | Use expected sequence for downstream design, observed coordinates for structure.
+  UniProt ID: P22629
+  Protein Name: Streptavidin
+  Organism: Streptomyces avidinii
+  Sequence Length: 183 aa
+
+PDB ID: 1YWT
+  Expected Peptide: RLSYpSTP
+  Observed Peptide: SHSYPA
+  Binder: 14-3-3
+  Peptide Chain: C
+  Binder Chain: A
+  PTM: Phosphorylated serine (SEP)
+  Peptide Center of Mass: [26.2466801071167, 40.65920013427734, 63.178860092163085]
+  Experimental Affinity: 100 nM
+  Source: Yaffe et al., 1997
+  Notes: Chain C contains phosphorylated serine (SEP)
+  Peptide Atoms: 50
+  Binder Atoms: 1793
+  Sequence Complete: False
+  Missing Residues: 6
+  Missing At: pos 1 (R), pos 2 (L), pos 5 (p), pos 6 (S), pos 7 (T)
+  Discrepancy Note: Missing 6 residues: pos 1 (R), pos 2 (L), pos 5 (p), pos 6 (S), pos 7 (T)... and 1 more | Note: The PDB structure contains partial peptide sequence. | Full expected sequence: RLSYpSTP | Use expected sequence for downstream design, observed coordinates for structure.
+  UniProt ID: Q04917
+  Protein Name: 14-3-3 protein eta
+  Gene: YWHAH
+  Organism: Homo sapiens
+  Sequence Length: 246 aa
+
+================================================================================

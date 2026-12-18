@@ -1,0 +1,157 @@
+{
+ "binder": "MDM2Q00987_A",
+ "reference": "C:\\Users\\visha\\OneDrive\\Desktop\\bio\\phase2_3_export_crystalpep\\reference\\1YCRB_real.pdb",
+ "peptide_rmsd": 3.2888442715856814e-15,
+ "model_vs_crystal_rmsd": 0.4907121984797167,
+ "T_true": [
+  [
+   0.9274261499788345,
+   -0.10999212497896935,
+   -0.3574667380023588,
+   23.985689133461072
+  ],
+  [
+   0.14447657435185385,
+   0.9869466578786581,
+   0.07115345364562846,
+   -25.656387649684177
+  ],
+  [
+   0.3449742828081382,
+   -0.11763514332357533,
+   0.9312114245735243,
+   9.828140665313626
+  ],
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ]
+ ],
+ "n_target_interface": 421,
+ "n_binder_interface": 454,
+ "best_true_desc_dist": 0.9442865252494812,
+ "desc_rank_in_considered_pool": 1,
+ "centers_in_true_interface": [
+  1,
+  37,
+  109,
+  225,
+  233,
+  263,
+  410,
+  419,
+  437
+ ],
+ "probes": [
+  {
+   "target_vertex": 233,
+   "binder_vertex": 1510,
+   "desc_dist": 0.9442865252494812,
+   "score_true_placement": 0.9790108879186775,
+   "score_after_fitting": 0.9844573413278741,
+   "icp_fitness": 0.8846153846153846,
+   "rmsd_fit_vs_true": 3.9498716925142876
+  },
+  {
+   "target_vertex": 109,
+   "binder_vertex": 1510,
+   "desc_dist": 0.9502549767494202,
+   "score_true_placement": 0.9790108879186775,
+   "score_after_fitting": 0.9886186908807397,
+   "icp_fitness": 0.8974358974358975,
+   "rmsd_fit_vs_true": 4.3266931991553275
+  },
+  {
+   "target_vertex": 410,
+   "binder_vertex": 165,
+   "desc_dist": 0.9510560035705566,
+   "score_true_placement": 0.9917799486864325,
+   "score_after_fitting": 0.9942668275861328,
+   "icp_fitness": 0.8928571428571429,
+   "rmsd_fit_vs_true": 3.116929379052319
+  },
+  {
+   "target_vertex": 419,
+   "binder_vertex": 506,
+   "desc_dist": 0.9926661849021912,
+   "score_true_placement": 0.9787382948345134,
+   "score_after_fitting": 0.9213130531237508,
+   "icp_fitness": 0.82,
+   "rmsd_fit_vs_true": 21.43272221072952
+  },
+  {
+   "target_vertex": 263,
+   "binder_vertex": 165,
+   "desc_dist": 1.026598572731018,
+   "score_true_placement": 0.9825906904559226,
+   "score_after_fitting": 0.9855140567994635,
+   "icp_fitness": 0.7738095238095238,
+   "rmsd_fit_vs_true": 3.4582516834737866
+  },
+  {
+   "target_vertex": 1,
+   "binder_vertex": 1447,
+   "desc_dist": 1.0711214542388916,
+   "score_true_placement": 0.9906137486262445,
+   "score_after_fitting": 0.9947067037944543,
+   "icp_fitness": 0.69,
+   "rmsd_fit_vs_true": 1.045013540066697
+  },
+  {
+   "target_vertex": 37,
+   "binder_vertex": 1586,
+   "desc_dist": 1.0778967142105103,
+   "score_true_placement": 0.9948222860150234,
+   "score_after_fitting": 0.9957841485355298,
+   "icp_fitness": 0.8,
+   "rmsd_fit_vs_true": 1.8562914670012542
+  },
+  {
+   "target_vertex": 437,
+   "binder_vertex": 1424,
+   "desc_dist": 1.0817046165466309,
+   "score_true_placement": 0.9231198024101943,
+   "score_after_fitting": 0.9815504137402746,
+   "icp_fitness": 0.73,
+   "rmsd_fit_vs_true": 3.206405510232512
+  },
+  {
+   "target_vertex": 308,
+   "binder_vertex": 2182,
+   "desc_dist": 1.0921695232391357,
+   "score_true_placement": 0.9621116400075754,
+   "score_after_fitting": 0.9823045907615835,
+   "icp_fitness": 0.5757575757575758,
+   "rmsd_fit_vs_true": 3.8610259810214616
+  },
+  {
+   "target_vertex": 39,
+   "binder_vertex": 203,
+   "desc_dist": 1.101307988166809,
+   "score_true_placement": 0.9804010977353063,
+   "score_after_fitting": 0.9914512809098154,
+   "icp_fitness": 0.57,
+   "rmsd_fit_vs_true": 2.4599336468618276
+  },
+  {
+   "target_vertex": 185,
+   "binder_vertex": 462,
+   "desc_dist": 1.1016920804977417,
+   "score_true_placement": 0.954145288922001,
+   "score_after_fitting": 0.962595278144064,
+   "icp_fitness": 0.6979166666666666,
+   "rmsd_fit_vs_true": 3.358512312477174
+  },
+  {
+   "target_vertex": 397,
+   "binder_vertex": 460,
+   "desc_dist": 1.1059695482254028,
+   "score_true_placement": 0.9876167022706721,
+   "score_after_fitting": 0.9876337210485715,
+   "icp_fitness": 0.73,
+   "rmsd_fit_vs_true": 1.3420582200645388
+  }
+ ]
+}

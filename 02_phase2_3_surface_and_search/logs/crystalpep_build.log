@@ -1,0 +1,211 @@
+
+RUNNING MASIF TRACK
+======================================================================
+
+CHECKING DOCKER
+======================================================================
+Docker engine is running.
+MaSIF Docker image is ready.
+
+VALIDATING PEPTIDE STRUCTURE (MASIF STEP 1)
+======================================================================
+Input PDB: data\predicted\1YCRB_peptide_predicted.pdb
+Atoms: 113
+Chains: ['B']
+No modified residues
+Step 1 PASS
+
+PROTONATING PEPTIDE (MASIF STEP 2)
+======================================================================
+Input PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\predicted\1YCRB_peptide_predicted.pdb
+Output directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCRB
+
+STARTING REDUCE
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+reduce: Added 105 hydrogens (0 hets)
+
+PEPTIDE PROTONATED SUCCESFULLY
+======================================================================
+Hydrogens: 105
+Repaired amide hydrogens: 0
+Protonated PDB: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCRB\00-raw_pdbs\1YCRB.pdb
+
+BUILDING SURFACE MESH (MASIF STEP 3)
+======================================================================
+Structure: 1YCRB_B
+
+STARTING MSMS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+Removing degenerated triangles
+MSMS vertices: 3599 | regular mesh vertices: 539
+
+SURFACE MESH OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCRB_B
+Vertices: 539
+Faces: 1088
+Mesh file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCRB\mesh_1YCRB_B.npz
+
+COMPUTING SURFACE FEATURES (MASIF STEP 4)
+======================================================================
+Structure: 1YCRB_B
+SEP phosphate charge: -2
+SEP hydropathy: -3.5
+
+STARTING HYDROGEN BONDS, HYDROPATHY AND APBS
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+PQR patched for PTM residues: {}
+Feature report: {'n_vertices': 539, 'charge_min': -26.60545, 'charge_max': 123.5441, 'hbond_min': -0.9933291485608973, 'hbond_max': 0.9242784780172855, 'hphob_min': -3.900000000000001, 'hphob_max': 3.8000000000000007, 'has_ptm': False}
+
+SURFACE FEATURES OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCRB_B
+Surface file: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCRB\01-benchmark_surfaces\1YCRB_B.ply
+Vertices: 539
+
+EXTRACTING SURFACE PATCHES (MASIF STEP 5)
+======================================================================
+Structure: 1YCRB_B
+
+STARTING MASIF PRECOMPUTATION
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+1YCRB_B
+Reading data from input ply surface files.
+Dijkstra took 0.62s
+Only MDS time: 25.83s
+Full loop time: 41.40s
+MDS took 41.40s
+
+PATCHES OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCRB_B
+Patches: 539
+Patch input shape: (539, 200, 5)
+Feature directory: C:\Users\visha\OneDrive\Desktop\bio\phase2_3_build_trimmed\data\masif\1YCRB\04b-precomputation_12A\precomputation\1YCRB_B
+
+COMPUTING DESCRIPTORS (MASIF STEP 6)
+======================================================================
+Structure: 1YCRB_B
+
+STARTING MASIF-SEARCH NETWORK
+----------------------------------------------------------------------
+mesg: ttyname failed: Inappropriate ioctl for device
+WARNING:tensorflow:From /masif/source/masif_modules/MaSIF_ppi_search.py:105: calling reduce_sum (from tensorflow.python.ops.math_ops) with keep_dims is deprecated and will be removed in a future version.
+Instructions for updating:
+keep_dims is deprecated, use keepdims instead
+2026-12-03 04:11:06.027271: I tensorflow/core/platform/cpu_feature_guard.cc:141] Your CPU supports instructions that this TensorFlow binary was not compiled to use: AVX2 FMA
+/usr/local/lib/python3.6/site-packages/tensorflow/python/ops/gradients_impl.py:112: UserWarning: Converting sparse IndexedSlices to a dense Tensor of unknown shape. This may consume a large amount of memory.
+  "Converting sparse IndexedSlices to a dense Tensor of unknown shape. "
+Setting model_dir to nn_models/sc05/all_feat/model_data/ 
+Setting desc_dir to data_preparation/descriptors/ 
+Setting feat_mask to [1.0, 1.0, 1.0, 1.0, 1.0] 
+Reading pre-trained network
+(80, 2)
+<tf.Variable 'mu_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_0:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_1:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_2:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_3:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'mu_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_rho_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'sigma_theta_4:0' shape=(1, 80) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_0:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_1:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_2:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_3:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'b_conv_4:0' shape=(80,) dtype=float32_ref>
+80
+<tf.Variable 'W_conv_0:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_1:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_2:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_3:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'W_conv_4:0' shape=(80, 80) dtype=float32_ref>
+6400
+<tf.Variable 'fully_connected/weights:0' shape=(400, 80) dtype=float32_ref>
+32000
+<tf.Variable 'fully_connected/biases:0' shape=(80,) dtype=float32_ref>
+80
+Total number parameters: 66080
+1YCRB_B
+Data loading time: 0.17s
+Running time: 3.67s
+
+DESCRIPTORS OBTAINED SUCCESFULLY
+======================================================================
+Structure: 1YCRB_B
+Descriptors: 539 x 80
+
+TARGET INVERTED (MASIF STEP 7)
+======================================================================
+Inverted descriptors: (539, 80)
+Mean distance straight vs inverted: 4.633
+No PTM found: searching with every target vertex.
+
+SEARCHING SCAFFOLD LIBRARY (MASIF STEP 9)
+======================================================================
+
+LIBRARY SEARCH FINISHED SUCCESFULLY
+======================================================================
+Scaffolds searched: 9
+Scaffolds kept: 9
+Results file: data\masif\1YCRB\search_results_1YCRB_B.csv
+Vertex pairs kept: 1500 | file: data\masif\1YCRB\search_pairs_1YCRB_B.csv
+Pairs per scaffold: MDM2Q00987 452, MDM4O15151 249, MUL1Q969V5 231, TFB1P32776 210, S100BP04271 208, RPA70P27694 59, TAF9Q16594 35, S100A4P26447 29, HMGB1P09429 27
+#1 MDM2Q00987 (MDM2_Q00987.pdb) | distance 0.944
+#2 TFB1P32776 (TFB1_P32776.pdb) | distance 1.006
+#3 MUL1Q969V5 (MUL1_Q969V5.pdb) | distance 1.066
+#4 MDM4O15151 (MDM4_O15151.pdb) | distance 1.109
+#5 S100BP04271 (S100B_P04271.pdb) | distance 1.195
+
+Known binder MDM2: rank 1 of 9 | distance 0.944
+mesg: ttyname failed: Inappropriate ioctl for device
+1YCRB_B
+Reading data from input ply surface files.
+Dijkstra took 0.34s
+Only MDS time: 1.08s
+Full loop time: 2.00s
+MDS took 2.00s
